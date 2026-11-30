@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-11-29T13:55:10Z",
+  "updated": "2026-11-30T13:01:50Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -27,9 +27,60 @@
   "بالاتنه » بافت",
   "بالاتنه » وست",
   "بالاتنه » بلوز و بادی",
-  "بالاتنه » سویشرت و بامبر و ژاکت"
+  "بالاتنه » سویشرت و بامبر و ژاکت",
+  "بالاتنه » کت و پانچو",
+  "بالاتنه » پالتو و بارانی"
  ],
  "products": [
+  {
+   "id": "a50106",
+   "alsatId": "50106",
+   "category": "بالاتنه » کت و پانچو",
+   "priceUnit": "piece",
+   "stock": 10,
+   "images": [
+    "images/products/alsat-50106-0-903fc8c5.jpg",
+    "images/products/alsat-50106-1-6560e736.jpg",
+    "images/products/alsat-50106-2-13eb4f74.jpg",
+    "images/products/alsat-50106-3-6987af4b.jpg",
+    "images/products/alsat-50106-4-28138633.jpg"
+   ],
+   "created": 1796043687353,
+   "updated": "2026-11-30T07:04:00Z",
+   "name": "ترنچ کت آوا",
+   "price": 3110000,
+   "pack": "۴",
+   "colors": "۴",
+   "sizing": "فری سایز",
+   "height": "",
+   "material": "کتان زارا استر تافته هم رنگ",
+   "code": "rx560000239310",
+   "desc": "ترنچ کت آوا — برند آراکس| ARAX"
+  },
+  {
+   "id": "a50105",
+   "alsatId": "50105",
+   "category": "بالاتنه » پالتو و بارانی",
+   "priceUnit": "piece",
+   "stock": 10,
+   "images": [
+    "images/products/alsat-50105-0-6091616b.jpg",
+    "images/products/alsat-50105-1-32f513da.jpg",
+    "images/products/alsat-50105-2-d6e1335b.jpg",
+    "images/products/alsat-50105-3-076b524a.jpg"
+   ],
+   "created": 1796043687353,
+   "updated": "2026-11-30T07:03:00Z",
+   "name": "پالتو بلند ناردین",
+   "price": 3480000,
+   "pack": "۴",
+   "colors": "۴",
+   "sizing": "فری سایز",
+   "height": "",
+   "material": "فوتر دو تن کش",
+   "code": "rx560000239309",
+   "desc": "پالتو بلند ناردین — برند آراکس| ARAX"
+  },
   {
    "id": "a49962",
    "alsatId": "49962",
