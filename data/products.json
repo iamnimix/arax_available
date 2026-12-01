@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-11-30T13:01:50Z",
+  "updated": "2026-12-01T07:34:13.658Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -1215,7 +1215,7 @@
    "category": "دورس و هودی",
    "pinned": false,
    "hidden": false,
-   "price": 1398000,
+   "price": 1598000,
    "priceUnit": "piece",
    "stock": 0,
    "code": "",
@@ -1238,7 +1238,8 @@
     "images/products/pmwrn3du0-cox5j5.jpg"
    ],
    "created": 1795340037270,
-   "updated": "2026-11-24T06:49:58.827Z"
+   "updated": "2026-12-01T07:34:12.078Z",
+   "locked": false
   },
   {
    "id": "pmwrmzp3i",
