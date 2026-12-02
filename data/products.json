@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:19:37.297Z",
+  "updated": "2026-12-02T20:19:50.153Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -314,7 +314,7 @@
   {
    "id": "a49907",
    "alsatId": "49907",
-   "category": "بالاتنه » وست",
+   "category": "وست",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -326,7 +326,7 @@
     "images/products/alsat-49907-5-7936967e.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T06:01:00Z",
+   "updated": "2026-12-02T20:19:48.905Z",
    "name": "وست پرادا",
    "price": 3280000,
    "pack": "۶",
@@ -335,7 +335,10 @@
    "height": "",
    "material": "پرادا داخل استر کشی شده",
    "code": "rx560000239297",
-   "desc": "مشکی دوبل"
+   "desc": "مشکی دوبل",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49906",
