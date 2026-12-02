@@ -104,15 +104,18 @@ function renderList(){
   const arr=[...f.filter(p=>p.pinned),...f.filter(p=>!p.pinned)];
   $('#list').innerHTML=arr.length?arr.map(p=>{
     const id=esc(p.id),c=clicks[p.id];
-    return `<div class="item ${p.pinned?'pinned':''} ${p.hidden?'hidden':''}">
+    return `<div class="item ${p.pinned?'pinned':''} ${p.hidden?'hidden':''} ${p.stock>0?'':'out'}">
     <div class="th" style="background-image:url('${esc(src(p.images?.[0]||''))}')"></div>
-    <div class="nm"><b>${esc(p.name)}</b> ${p.hidden?'<span class="hid">مخفی</span>':''}${p.alsatId?` <span class="hid" style="background:#2f5be0">آلسات${p.locked?' 🔒':''}</span>`:''}<br><small>${p.category?esc(p.category)+' — ':''}${fa(p.price)} تومان${p.priceUnit==='pack'?' (هر پک)':''}${c?` — 👁 ${fa(c)} کلیک`:''}</small></div>
-    <div class="stp" title="موجودی (پک)"><button data-sm="${id}">−</button><b>${fa(p.stock)}</b><button data-sp="${id}">+</button></div>
+    <div class="mid">
+      <div class="nm"><b>${esc(p.name)}</b> ${p.hidden?'<span class="hid">مخفی</span>':''}${p.alsatId?` <span class="hid" style="background:#2f5be0">آلسات${p.locked?' 🔒':''}</span>`:''}</div>
+      <div class="pr"><input type="number" inputmode="numeric" min="0" data-pr="${id}" value="${+p.price||0}"><span>تومان${p.priceUnit==='pack'?' / پک':''}</span></div>
+      <div class="stk"><span>موجودی:</span><div class="stp" title="موجودی (پک)"><button data-sm="${id}">−</button><b>${fa(p.stock)}</b><button data-sp="${id}">+</button></div></div>
+    </div>
     <div class="acts">
+      <button class="btn ${p.stock>0?'danger':'ghost'} sm" data-oos="${id}" ${p.stock>0?'':'disabled'}>${p.stock>0?'⛔ اتمام موجودی':'تمام شده'}</button>
       <button class="pin ${p.pinned?'on':''}" data-pn="${id}">${p.pinned?'📌 پین شده':'📍 پین'}</button>
-      <button class="btn ghost sm" data-hd="${id}">${p.hidden?'نمایش دادن':'مخفی کردن'}</button>
-      <button class="btn ghost sm" data-cl="${id}">🔗 کپی لینک</button>
-      <button class="btn ghost sm" data-dp="${id}">⎘ کپی محصول</button>
+      <button class="btn ghost sm" data-cl="${id}">🔗 لینک</button>
+      <button class="btn ghost sm" data-dp="${id}">⎘ کپی</button>
       <button class="btn ghost sm" data-e="${id}">ویرایش</button>
       <button class="btn danger sm" data-d="${id}">حذف</button>
     </div></div>`}).join('')
@@ -120,7 +123,7 @@ function renderList(){
 }
 /* ذخیره‌ی گروهی تغییر موجودی */
 let tm,busy=false,dirty=false;
-function queueSave(){dirty=true;clearTimeout(tm);say('#gmsg','تغییر موجودی در حال ثبت...');tm=setTimeout(flush,1200)}
+function queueSave(){dirty=true;clearTimeout(tm);say('#gmsg','تغییرات در حال ثبت...');tm=setTimeout(flush,1200)}
 async function flush(){
   if(busy){tm=setTimeout(flush,600);return}
   busy=true;dirty=false;
@@ -135,10 +138,8 @@ $('#list').onclick=async e=>{
     const id=d.sm||d.sp,dl=d.sm?-1:1;
     upd(id,x=>({...x,stock:Math.max(0,(+x.stock||0)+dl),updated:new Date().toISOString()}));renderList();queueSave();return;
   }
-  if(d.pn||d.hd){
-    const id=d.pn||d.hd,k=d.pn?'pinned':'hidden';
-    upd(id,x=>({...x,[k]:!x[k]}));renderList();queueSave();return;
-  }
+  if(d.oos){upd(d.oos,x=>({...x,stock:0,updated:new Date().toISOString()}));renderList();queueSave();return}
+  if(d.pn){upd(d.pn,x=>({...x,pinned:!x.pinned}));renderList();queueSave();return}
   if(d.cl){
     const u=productLink(d.cl);
     try{await navigator.clipboard.writeText(u);say('#gmsg','لینک محصول کپی شد: '+u)}catch(err){prompt('لینک محصول:',u)}
@@ -158,6 +159,11 @@ $('#list').onclick=async e=>{
     }catch(err){say('#gmsg','خطا: '+err.message,true)}
   }
 };
+$('#list').oninput=e=>{
+  const id=e.target.dataset.pr;if(id===undefined)return;
+  const v=Math.max(0,parseInt(String(e.target.value).replace(/[^\d]/g,''))||0);
+  upd(id,x=>({...x,price:v,updated:new Date().toISOString()}));queueSave();
+};
 $('#backup').onclick=()=>{
   const a=document.createElement('a');
   a.href=URL.createObjectURL(new Blob([JSON.stringify(db,null,1)],{type:'application/json'}));
@@ -172,7 +178,7 @@ function openForm(p,copy){
   $('#ftitle').textContent=copy?'کپی محصول (عکس و اسم را عوض کنید)':p?'ویرایش محصول':'محصول جدید';
   F.forEach(k=>$('#f_'+k).value=p?(p[k]??''):'');
   if(copy)$('#f_name').value=p.name+' (کپی)';
-  $('#f_unit').value=p?.priceUnit||'piece';$('#f_lock').checked=!copy&&!!p?.locked;
+  $('#f_unit').value=p?.priceUnit||'piece';$('#f_lock').checked=!copy&&!!p?.locked;$('#f_hidden').checked=!copy&&!!p?.hidden;
   $('#f_category').innerHTML='<option value="">— بدون دسته —</option>'+db.categories.map(c=>`<option ${p&&p.category===c?'selected':''}>${esc(c)}</option>`).join('');
   imgs=copy?[]:(p?.images||[]).map(path=>({path}));
   $('#f_wm').checked=localStorage.getItem('arax_wm')!=='0';
@@ -243,7 +249,7 @@ $('#saveBtn').onclick=async()=>{
       await putFile(path,im.dataUrl.split(',')[1],'add image');
       preview[path]=im.dataUrl;paths.push(path);
     }
-    const p={...(editing||{}),id,name,locked:$('#f_lock').checked,category:$('#f_category').value,pinned:!!editing?.pinned,hidden:!!editing?.hidden,
+    const p={...(editing||{}),id,name,locked:$('#f_lock').checked,category:$('#f_category').value,pinned:!!editing?.pinned,hidden:$('#f_hidden').checked,
       price:+$('#f_price').value||0,priceUnit:$('#f_unit').value,stock:+$('#f_stock').value||0,
       code:$('#f_code').value.trim(),sizing:$('#f_sizing').value.trim(),height:$('#f_height').value.trim(),material:$('#f_material').value.trim(),colors:$('#f_colors').value.trim(),pack:$('#f_pack').value.trim(),
       desc:$('#f_desc').value.trim(),images:paths,created:editing?.created||Date.now(),updated:new Date().toISOString()};
