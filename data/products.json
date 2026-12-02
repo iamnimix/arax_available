@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:18:40.930Z",
+  "updated": "2026-12-02T20:19:02.561Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -390,7 +390,7 @@
   {
    "id": "a49904",
    "alsatId": "49904",
-   "category": "بالاتنه » سویشرت و بامبر و ژاکت",
+   "category": "محصولات جین",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -402,7 +402,7 @@
     "images/products/alsat-49904-5-89e281bc.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T06:02:00Z",
+   "updated": "2026-12-02T20:19:01.559Z",
    "name": "جکت جین مونیکا",
    "price": 2430000,
    "pack": "۴",
@@ -411,7 +411,10 @@
    "height": "",
    "material": "جین براش شست رفته",
    "code": "rx560000239294",
-   "desc": "جکت جین مونیکا — برند آراکس| ARAX"
+   "desc": "جکت جین مونیکا — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49903",
