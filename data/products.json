@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:19:02.561Z",
+  "updated": "2026-12-02T20:19:37.297Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -340,7 +340,7 @@
   {
    "id": "a49906",
    "alsatId": "49906",
-   "category": "بالاتنه » بلوز و بادی",
+   "category": "بلوز",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -351,7 +351,7 @@
     "images/products/alsat-49906-4-cfa91050.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T06:01:00Z",
+   "updated": "2026-12-02T20:19:35.560Z",
    "name": "بلوز فانریپ یقه ۵ سانت ترند",
    "price": 1160000,
    "pack": "۵",
@@ -360,7 +360,10 @@
    "height": "",
    "material": "فانریپ کش پنبه",
    "code": "rx560000239296",
-   "desc": "بلوز فانریپ یقه ۵ سانت ترند — برند آراکس| ARAX"
+   "desc": "بلوز فانریپ یقه ۵ سانت ترند — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49905",
