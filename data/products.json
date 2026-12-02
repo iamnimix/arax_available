@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:20:53.470Z",
+  "updated": "2026-12-02T20:21:01.933Z",
   "alsatIgnore": [
    "49694",
    "49949"
@@ -177,7 +177,7 @@
   {
    "id": "a49952",
    "alsatId": "49952",
-   "category": "بالاتنه » بافت",
+   "category": "بافت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -186,7 +186,7 @@
     "images/products/alsat-49952-2-107895d7.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T09:47:00Z",
+   "updated": "2026-12-02T20:21:01.111Z",
    "name": "بافت پلو پرچمی",
    "price": 1958000,
    "pack": "۶",
@@ -195,7 +195,10 @@
    "height": "",
    "material": "بافت آکریلیک",
    "code": "rx560000239303",
-   "desc": "بافت پلو پرچمی — برند آراکس| ARAX"
+   "desc": "بافت پلو پرچمی — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49946",
