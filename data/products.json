@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:17:50.325Z",
+  "updated": "2026-12-02T20:18:03.862Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -489,7 +489,7 @@
   {
    "id": "a49682",
    "alsatId": "49682",
-   "category": "ست » راحتی",
+   "category": "محصولات ست",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -501,7 +501,7 @@
     "images/products/alsat-49682-5-3e2a4abc.jpg"
    ],
    "created": 1795858380818,
-   "updated": "2026-11-28T05:50:00Z",
+   "updated": "2026-12-02T20:18:02.447Z",
    "name": "ست سه تیکه",
    "price": 2850000,
    "pack": "۴",
@@ -510,7 +510,10 @@
    "height": "",
    "material": "دورس حوله ای درجه ۱",
    "code": "rx560000239289",
-   "desc": "ست سه تیکه — برند آراکس| ARAX"
+   "desc": "ست سه تیکه — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49680",
