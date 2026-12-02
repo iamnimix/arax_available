@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:18:15.659Z",
+  "updated": "2026-12-02T20:18:40.930Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -416,7 +416,7 @@
   {
    "id": "a49903",
    "alsatId": "49903",
-   "category": "ست » راحتی",
+   "category": "محصولات ست",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -427,7 +427,7 @@
     "images/products/alsat-49903-4-da144970.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T06:02:00Z",
+   "updated": "2026-12-02T20:18:39.445Z",
    "name": "ست سه تیکه وست تیشرت جاگر",
    "price": 2850000,
    "pack": "۵",
@@ -436,7 +436,10 @@
    "height": "",
    "material": "دورس حوله ای داخل کرک با کیفیت",
    "code": "rx560000239293",
-   "desc": "ست سه تیکه وست تیشرت جاگر — برند آراکس| ARAX"
+   "desc": "ست سه تیکه وست تیشرت جاگر — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49692",
