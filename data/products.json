@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:21:29.026Z",
+  "updated": "2026-12-02T20:21:41.225Z",
   "alsatIgnore": [
    "49694",
    "49949"
@@ -32,6 +32,27 @@
   "بالاتنه » پالتو و بارانی"
  ],
  "products": [
+  {
+   "id": "pmx6kn7q9",
+   "name": "بافت کاردیگان دکمه ای لوزی (کپی)",
+   "locked": false,
+   "category": "بافت",
+   "pinned": false,
+   "hidden": false,
+   "price": 2068000,
+   "priceUnit": "piece",
+   "stock": 10,
+   "code": "rx560000239307",
+   "sizing": "فری سایز",
+   "height": "",
+   "material": "بافت آکریلیک",
+   "colors": "۳",
+   "pack": "۶",
+   "desc": "بافت کاردیگان دکمه ای لوزی — برند آراکس| ARAX",
+   "images": [],
+   "created": 1796242899682,
+   "updated": "2026-12-02T20:21:39.682Z"
+  },
   {
    "id": "pmx6kmyb1",
    "name": "بافت پلوشرت دکمه دار (کپی)",
