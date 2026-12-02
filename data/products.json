@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T21:37:11.755Z",
+  "updated": "2026-12-02T21:37:17.906Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -21,8 +21,7 @@
   "اورال",
   "پالتو",
   "بالاتنه » شومیز‌",
-  "بالاتنه » کاپشن و پافر",
-  "ست » راحتی"
+  "بالاتنه » کاپشن و پافر"
  ],
  "products": [
   {
@@ -410,7 +409,7 @@
   {
    "id": "a49903",
    "alsatId": "49903",
-   "category": "ست » راحتی",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -457,7 +456,7 @@
   {
    "id": "a49683",
    "alsatId": "49683",
-   "category": "ست » راحتی",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -483,7 +482,7 @@
   {
    "id": "a49682",
    "alsatId": "49682",
-   "category": "ست » راحتی",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -509,7 +508,7 @@
   {
    "id": "a49680",
    "alsatId": "49680",
-   "category": "ست » راحتی",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
