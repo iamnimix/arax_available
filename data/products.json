@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:18:03.862Z",
+  "updated": "2026-12-02T20:18:15.659Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -463,7 +463,7 @@
   {
    "id": "a49683",
    "alsatId": "49683",
-   "category": "ست » راحتی",
+   "category": "محصولات ست",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -475,7 +475,7 @@
     "images/products/alsat-49683-5-33acc633.jpg"
    ],
    "created": 1795858380818,
-   "updated": "2026-11-28T05:50:00Z",
+   "updated": "2026-12-02T20:18:14.285Z",
    "name": "ست بیسیک نیم زیپ",
    "price": 2320000,
    "pack": "۶",
@@ -484,7 +484,10 @@
    "height": "",
    "material": "دورس حوله ای با کیفیت",
    "code": "rx560000239290",
-   "desc": "مشکی دوبل"
+   "desc": "مشکی دوبل",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49682",
