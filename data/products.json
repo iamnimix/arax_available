@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:17:35.561Z",
+  "updated": "2026-12-02T20:17:50.325Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -515,7 +515,7 @@
   {
    "id": "a49680",
    "alsatId": "49680",
-   "category": "ست » راحتی",
+   "category": "محصولات ست",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -526,7 +526,7 @@
     "images/products/alsat-49680-4-1d610947.jpg"
    ],
    "created": 1795858380818,
-   "updated": "2026-11-28T05:55:00Z",
+   "updated": "2026-12-02T20:17:49.055Z",
    "name": "ست نیویورک",
    "price": 2320000,
    "pack": "۴",
@@ -535,7 +535,10 @@
    "height": "",
    "material": "دورس حوله ای داخل کرک با کیفیت",
    "code": "rx560000239288",
-   "desc": "ست نیویورک — برند آراکس| ARAX"
+   "desc": "ست نیویورک — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49678",
