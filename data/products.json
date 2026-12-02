@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:20:12.630Z",
+  "updated": "2026-12-02T20:20:35.693Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -247,7 +247,7 @@
   {
    "id": "a49938",
    "alsatId": "49938",
-   "category": "بالاتنه » بافت",
+   "category": "بافت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -255,7 +255,7 @@
     "images/products/alsat-49938-1-5b7a7b13.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T09:49:00Z",
+   "updated": "2026-12-02T20:20:34.525Z",
    "name": "بافت یقه دکمه راه راه",
    "price": 1958000,
    "pack": "۶",
@@ -264,7 +264,10 @@
    "height": "",
    "material": "بافت اکریلیک اعلا لطیف",
    "code": "rx560000239300",
-   "desc": "بافت یقه دکمه راه راه — برند آراکس| ARAX"
+   "desc": "بافت یقه دکمه راه راه — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49910",
