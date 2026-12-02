@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T21:37:26.426Z",
+  "updated": "2026-12-02T21:38:08.284Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -25,7 +25,7 @@
   {
    "id": "a50106",
    "alsatId": "50106",
-   "category": "",
+   "category": "بامبر و ترنچ کت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -36,7 +36,7 @@
     "images/products/alsat-50106-4-28138633.jpg"
    ],
    "created": 1796043687353,
-   "updated": "2026-11-30T07:04:00Z",
+   "updated": "2026-12-02T21:38:06.994Z",
    "name": "ترنچ کت آوا",
    "price": 3110000,
    "pack": "۴",
@@ -45,7 +45,10 @@
    "height": "",
    "material": "کتان زارا استر تافته هم رنگ",
    "code": "rx560000239310",
-   "desc": "ترنچ کت آوا — برند آراکس| ARAX"
+   "desc": "ترنچ کت آوا — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a50105",
