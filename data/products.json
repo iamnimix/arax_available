@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:21:41.225Z",
+  "updated": "2026-12-02T20:22:08.895Z",
   "alsatIgnore": [
    "49694",
    "49949"
@@ -148,7 +148,7 @@
   {
    "id": "a49959",
    "alsatId": "49959",
-   "category": "بالاتنه » بافت",
+   "category": "بافت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -157,7 +157,7 @@
     "images/products/alsat-49959-2-48e010d7.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T09:47:00Z",
+   "updated": "2026-12-02T20:22:07.583Z",
    "name": "بافت کاردیگان دکمه ای لوزی",
    "price": 2068000,
    "pack": "۶",
@@ -166,7 +166,10 @@
    "height": "",
    "material": "بافت آکریلیک",
    "code": "rx560000239307",
-   "desc": "بافت کاردیگان دکمه ای لوزی — برند آراکس| ARAX"
+   "desc": "بافت کاردیگان دکمه ای لوزی — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49958",
