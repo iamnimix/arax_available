@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:20:35.693Z",
+  "updated": "2026-12-02T20:20:47.346Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -223,7 +223,7 @@
   {
    "id": "a49946",
    "alsatId": "49946",
-   "category": "بالاتنه » بافت",
+   "category": "بافت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -233,7 +233,7 @@
     "images/products/alsat-49946-3-d6eb5693.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T09:48:00Z",
+   "updated": "2026-12-02T20:20:46.116Z",
    "name": "بافت منگو",
    "price": 1600000,
    "pack": "۶",
@@ -242,7 +242,10 @@
    "height": "",
    "material": "بافت آکریلیک",
    "code": "rx560000239301",
-   "desc": "بافت منگو — برند آراکس| ARAX"
+   "desc": "بافت منگو — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49938",
