@@ -1,10 +1,9 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:22:20.399Z",
+  "updated": "2026-12-02T20:26:01.281Z",
   "alsatIgnore": [
-   "49694",
-   "49949"
+   "49694"
   ]
  },
  "categories": [
@@ -13,6 +12,7 @@
   "محصولات شلوار",
   "محصولات ست",
   "دورس و هودی",
+  "بامبر و ترنچ کت",
   "وست",
   "بافت",
   "بلوز",
@@ -32,48 +32,6 @@
   "بالاتنه » پالتو و بارانی"
  ],
  "products": [
-  {
-   "id": "pmx6kn7q9",
-   "name": "بافت کاردیگان دکمه ای لوزی (کپی)",
-   "locked": false,
-   "category": "بافت",
-   "pinned": false,
-   "hidden": false,
-   "price": 2068000,
-   "priceUnit": "piece",
-   "stock": 10,
-   "code": "rx560000239307",
-   "sizing": "فری سایز",
-   "height": "",
-   "material": "بافت آکریلیک",
-   "colors": "۳",
-   "pack": "۶",
-   "desc": "بافت کاردیگان دکمه ای لوزی — برند آراکس| ARAX",
-   "images": [],
-   "created": 1796242899682,
-   "updated": "2026-12-02T20:21:39.682Z"
-  },
-  {
-   "id": "pmx6kmyb1",
-   "name": "بافت پلوشرت دکمه دار (کپی)",
-   "locked": false,
-   "category": "بافت",
-   "pinned": false,
-   "hidden": false,
-   "price": 1798000,
-   "priceUnit": "piece",
-   "stock": 10,
-   "code": "rx560000239306",
-   "sizing": "فری سایز",
-   "height": "",
-   "material": "بافت آکریلیک",
-   "colors": "۴",
-   "pack": "۸",
-   "desc": "بافت پلوشرت دکمه دار — برند آراکس| ARAX",
-   "images": [],
-   "created": 1796242887469,
-   "updated": "2026-12-02T20:21:27.469Z"
-  },
   {
    "id": "a50106",
    "alsatId": "50106",
@@ -126,7 +84,7 @@
   {
    "id": "a49962",
    "alsatId": "49962",
-   "category": "بافت",
+   "category": "بالاتنه » بافت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -134,7 +92,7 @@
     "images/products/alsat-49962-1-169c8cce.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:22:18.818Z",
+   "updated": "2026-11-29T07:30:00Z",
    "name": "کراپ بافت",
    "price": 887000,
    "pack": "۵",
@@ -143,15 +101,12 @@
    "height": "50",
    "material": "بافت وارداتی",
    "code": "rx560000239308",
-   "desc": "فری سایز 36 تا46",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "فری سایز 36 تا46"
   },
   {
    "id": "a49959",
    "alsatId": "49959",
-   "category": "بافت",
+   "category": "بالاتنه » بافت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -160,7 +115,7 @@
     "images/products/alsat-49959-2-48e010d7.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:22:07.583Z",
+   "updated": "2026-11-29T09:47:00Z",
    "name": "بافت کاردیگان دکمه ای لوزی",
    "price": 2068000,
    "pack": "۶",
@@ -169,10 +124,7 @@
    "height": "",
    "material": "بافت آکریلیک",
    "code": "rx560000239307",
-   "desc": "بافت کاردیگان دکمه ای لوزی — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "بافت کاردیگان دکمه ای لوزی — برند آراکس| ARAX"
   },
   {
    "id": "a49958",
@@ -201,7 +153,7 @@
   {
    "id": "a49954",
    "alsatId": "49954",
-   "category": "دورس و هودی",
+   "category": "بالاتنه » هودی و دورس",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -211,7 +163,7 @@
     "images/products/alsat-49954-3-73432a1c.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:21:15.275Z",
+   "updated": "2026-11-29T09:47:00Z",
    "name": "دورس TH",
    "price": 2298000,
    "pack": "۴",
@@ -220,15 +172,12 @@
    "height": "",
    "material": "جنس پنبه دورس سه نخ",
    "code": "rx560000239304",
-   "desc": "فیری سایز از 36تا48",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "فیری سایز از 36تا48"
   },
   {
    "id": "a49952",
    "alsatId": "49952",
-   "category": "بافت",
+   "category": "بالاتنه » بافت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -237,7 +186,7 @@
     "images/products/alsat-49952-2-107895d7.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:21:01.111Z",
+   "updated": "2026-11-29T09:47:00Z",
    "name": "بافت پلو پرچمی",
    "price": 1958000,
    "pack": "۶",
@@ -246,15 +195,36 @@
    "height": "",
    "material": "بافت آکریلیک",
    "code": "rx560000239303",
-   "desc": "بافت پلو پرچمی — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "بافت پلو پرچمی — برند آراکس| ARAX"
+  },
+  {
+   "id": "a49949",
+   "alsatId": "49949",
+   "category": "بالاتنه » بافت",
+   "priceUnit": "piece",
+   "stock": 10,
+   "images": [
+    "images/products/alsat-49949-0-b074f6e2.jpg",
+    "images/products/alsat-49949-1-bc6e1d23.jpg",
+    "images/products/alsat-49949-2-64f4f6ad.jpg",
+    "images/products/alsat-49949-3-4340fb9b.jpg"
+   ],
+   "created": 1795960359410,
+   "updated": "2026-11-29T09:47:00Z",
+   "name": "بافت کاردیگن پولو راه راه",
+   "price": 2188000,
+   "pack": "۶",
+   "colors": "۳",
+   "sizing": "فری سایز",
+   "height": "",
+   "material": "بافت آکریلیک",
+   "code": "rx560000239302",
+   "desc": "بافت کاردیگن پولو راه راه — برند آراکس| ARAX"
   },
   {
    "id": "a49946",
    "alsatId": "49946",
-   "category": "بافت",
+   "category": "بالاتنه » بافت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -264,7 +234,7 @@
     "images/products/alsat-49946-3-d6eb5693.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:20:46.116Z",
+   "updated": "2026-11-29T09:48:00Z",
    "name": "بافت منگو",
    "price": 1600000,
    "pack": "۶",
@@ -273,15 +243,12 @@
    "height": "",
    "material": "بافت آکریلیک",
    "code": "rx560000239301",
-   "desc": "بافت منگو — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "بافت منگو — برند آراکس| ARAX"
   },
   {
    "id": "a49938",
    "alsatId": "49938",
-   "category": "بافت",
+   "category": "بالاتنه » بافت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -289,7 +256,7 @@
     "images/products/alsat-49938-1-5b7a7b13.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:20:34.525Z",
+   "updated": "2026-11-29T09:49:00Z",
    "name": "بافت یقه دکمه راه راه",
    "price": 1958000,
    "pack": "۶",
@@ -298,10 +265,7 @@
    "height": "",
    "material": "بافت اکریلیک اعلا لطیف",
    "code": "rx560000239300",
-   "desc": "بافت یقه دکمه راه راه — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "بافت یقه دکمه راه راه — برند آراکس| ARAX"
   },
   {
    "id": "a49910",
@@ -330,14 +294,14 @@
   {
    "id": "a49909",
    "alsatId": "49909",
-   "category": "بافت",
+   "category": "بالاتنه » بافت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
     "images/products/alsat-49909-0-ec862e15.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:20:11.313Z",
+   "updated": "2026-11-29T06:00:00Z",
    "name": "بافت یقه گرد یلدایی",
    "price": 1790000,
    "pack": "۵",
@@ -346,15 +310,12 @@
    "height": "",
    "material": "بافت اکریل",
    "code": "rx560000239298",
-   "desc": "بافت یقه گرد یلدایی — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "بافت یقه گرد یلدایی — برند آراکس| ARAX"
   },
   {
    "id": "a49907",
    "alsatId": "49907",
-   "category": "وست",
+   "category": "بالاتنه » وست",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -366,7 +327,7 @@
     "images/products/alsat-49907-5-7936967e.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:19:48.905Z",
+   "updated": "2026-11-29T06:01:00Z",
    "name": "وست پرادا",
    "price": 3280000,
    "pack": "۶",
@@ -375,15 +336,12 @@
    "height": "",
    "material": "پرادا داخل استر کشی شده",
    "code": "rx560000239297",
-   "desc": "مشکی دوبل",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "مشکی دوبل"
   },
   {
    "id": "a49906",
    "alsatId": "49906",
-   "category": "بلوز",
+   "category": "بالاتنه » بلوز و بادی",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -394,7 +352,7 @@
     "images/products/alsat-49906-4-cfa91050.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:19:35.560Z",
+   "updated": "2026-11-29T06:01:00Z",
    "name": "بلوز فانریپ یقه ۵ سانت ترند",
    "price": 1160000,
    "pack": "۵",
@@ -403,10 +361,7 @@
    "height": "",
    "material": "فانریپ کش پنبه",
    "code": "rx560000239296",
-   "desc": "بلوز فانریپ یقه ۵ سانت ترند — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "بلوز فانریپ یقه ۵ سانت ترند — برند آراکس| ARAX"
   },
   {
    "id": "a49905",
@@ -436,7 +391,7 @@
   {
    "id": "a49904",
    "alsatId": "49904",
-   "category": "محصولات جین",
+   "category": "بالاتنه » سویشرت و بامبر و ژاکت",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -448,7 +403,7 @@
     "images/products/alsat-49904-5-89e281bc.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:19:01.559Z",
+   "updated": "2026-11-29T06:02:00Z",
    "name": "جکت جین مونیکا",
    "price": 2430000,
    "pack": "۴",
@@ -457,15 +412,12 @@
    "height": "",
    "material": "جین براش شست رفته",
    "code": "rx560000239294",
-   "desc": "جکت جین مونیکا — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "جکت جین مونیکا — برند آراکس| ARAX"
   },
   {
    "id": "a49903",
    "alsatId": "49903",
-   "category": "محصولات ست",
+   "category": "ست » راحتی",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -476,7 +428,7 @@
     "images/products/alsat-49903-4-da144970.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-02T20:18:39.445Z",
+   "updated": "2026-11-29T06:02:00Z",
    "name": "ست سه تیکه وست تیشرت جاگر",
    "price": 2850000,
    "pack": "۵",
@@ -485,10 +437,7 @@
    "height": "",
    "material": "دورس حوله ای داخل کرک با کیفیت",
    "code": "rx560000239293",
-   "desc": "ست سه تیکه وست تیشرت جاگر — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "ست سه تیکه وست تیشرت جاگر — برند آراکس| ARAX"
   },
   {
    "id": "a49692",
@@ -515,7 +464,7 @@
   {
    "id": "a49683",
    "alsatId": "49683",
-   "category": "محصولات ست",
+   "category": "ست » راحتی",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -527,7 +476,7 @@
     "images/products/alsat-49683-5-33acc633.jpg"
    ],
    "created": 1795858380818,
-   "updated": "2026-12-02T20:18:14.285Z",
+   "updated": "2026-11-28T05:50:00Z",
    "name": "ست بیسیک نیم زیپ",
    "price": 2320000,
    "pack": "۶",
@@ -536,15 +485,12 @@
    "height": "",
    "material": "دورس حوله ای با کیفیت",
    "code": "rx560000239290",
-   "desc": "مشکی دوبل",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "مشکی دوبل"
   },
   {
    "id": "a49682",
    "alsatId": "49682",
-   "category": "محصولات ست",
+   "category": "ست » راحتی",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -556,7 +502,7 @@
     "images/products/alsat-49682-5-3e2a4abc.jpg"
    ],
    "created": 1795858380818,
-   "updated": "2026-12-02T20:18:02.447Z",
+   "updated": "2026-11-28T05:50:00Z",
    "name": "ست سه تیکه",
    "price": 2850000,
    "pack": "۴",
@@ -565,15 +511,12 @@
    "height": "",
    "material": "دورس حوله ای درجه ۱",
    "code": "rx560000239289",
-   "desc": "ست سه تیکه — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "ست سه تیکه — برند آراکس| ARAX"
   },
   {
    "id": "a49680",
    "alsatId": "49680",
-   "category": "محصولات ست",
+   "category": "ست » راحتی",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -584,7 +527,7 @@
     "images/products/alsat-49680-4-1d610947.jpg"
    ],
    "created": 1795858380818,
-   "updated": "2026-12-02T20:17:49.055Z",
+   "updated": "2026-11-28T05:55:00Z",
    "name": "ست نیویورک",
    "price": 2320000,
    "pack": "۴",
@@ -593,15 +536,12 @@
    "height": "",
    "material": "دورس حوله ای داخل کرک با کیفیت",
    "code": "rx560000239288",
-   "desc": "ست نیویورک — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "ست نیویورک — برند آراکس| ARAX"
   },
   {
    "id": "a49678",
    "alsatId": "49678",
-   "category": "دورس و هودی",
+   "category": "بالاتنه » هودی و دورس",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -615,7 +555,7 @@
     "images/products/alsat-49678-7-be204fe6.jpg"
    ],
    "created": 1795858380818,
-   "updated": "2026-12-02T20:17:34.211Z",
+   "updated": "2026-11-28T06:11:00Z",
    "name": "دورس یقه گرد CHICAGO",
    "price": 1110000,
    "pack": "۷",
@@ -624,15 +564,12 @@
    "height": "",
    "material": "دورس حوله ای ویتکس با کیفیت",
    "code": "rx560000239287",
-   "desc": "دورس یقه گرد CHICAGO — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "دورس یقه گرد CHICAGO — برند آراکس| ARAX"
   },
   {
    "id": "a49662",
    "alsatId": "49662",
-   "category": "بافت",
+   "category": "بالاتنه » بافت",
    "priceUnit": "piece",
    "stock": 0,
    "images": [
@@ -642,7 +579,7 @@
     "images/products/alsat-49662-3-69882536.jpg"
    ],
    "created": 1795858380818,
-   "updated": "2026-12-02T20:17:18.548Z",
+   "updated": "2026-11-28T09:03:00Z",
    "name": "بافت لوزی اکریل",
    "price": 2100000,
    "pack": "۶",
@@ -651,10 +588,7 @@
    "height": "",
    "material": "اکریل ترک",
    "code": "rx560000239286",
-   "desc": "بافت لوزی اکریل — برند آراکس| ARAX",
-   "locked": false,
-   "pinned": false,
-   "hidden": false
+   "desc": "بافت لوزی اکریل — برند آراکس| ARAX"
   },
   {
    "id": "pmwwj168s",
@@ -2124,7 +2058,7 @@
   {
    "id": "pmwhlre94",
    "name": "مدل مزونی:ترنچ کت گاردن",
-   "category": "",
+   "category": "بامبر و ترنچ کت",
    "pinned": false,
    "hidden": false,
    "price": 2798000,
@@ -2262,7 +2196,7 @@
   {
    "id": "pmwfdlchg",
    "name": "بامبر جکت grayer",
-   "category": "",
+   "category": "بامبر و ترنچ کت",
    "pinned": false,
    "hidden": false,
    "price": 2598000,
@@ -2812,7 +2746,7 @@
   {
    "id": "pmw4x3huw",
    "name": "مدل مزونی: بامبر ،چریکی کارلا (karla )",
-   "category": "",
+   "category": "بامبر و ترنچ کت",
    "pinned": false,
    "hidden": false,
    "price": 2198000,
@@ -3072,7 +3006,7 @@
   {
    "id": "pmw12mt9v",
    "name": "ترنچ کت تدی",
-   "category": "",
+   "category": "بامبر و ترنچ کت",
    "pinned": false,
    "price": 2688000,
    "stock": 2,
@@ -3393,7 +3327,7 @@
    "id": "pmvxvzw88",
    "name": "بامبر چرم کلاهدار",
    "category": "محصولات چرم",
-   "pinned": true,
+   "pinned": false,
    "hidden": false,
    "price": 2198000,
    "priceUnit": "piece",
@@ -3436,7 +3370,7 @@
   {
    "id": "pmvxtfl0j",
    "name": "بامبر  جکت مغزی دوزی FORD",
-   "category": "",
+   "category": "بامبر و ترنچ کت",
    "pinned": false,
    "price": 2798000,
    "stock": 2,
@@ -3476,7 +3410,7 @@
   {
    "id": "pmvxhxmg3",
    "name": "بامبر جکت 98",
-   "category": "",
+   "category": "بامبر و ترنچ کت",
    "pinned": false,
    "price": 3598000,
    "stock": 2,
@@ -3666,7 +3600,7 @@
   {
    "id": "pmvw7zbwl",
    "name": "بامبر گلدوزی هرمس",
-   "category": "",
+   "category": "بامبر و ترنچ کت",
    "pinned": false,
    "price": 1979993,
    "stock": 2,
@@ -4324,7 +4258,7 @@
   {
    "id": "pmvrwcyos",
    "name": "بامبر جکت کژال",
-   "category": "",
+   "category": "بامبر و ترنچ کت",
    "pinned": false,
    "price": 2980000,
    "stock": 2,
