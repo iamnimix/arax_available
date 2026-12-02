@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T21:38:08.284Z",
+  "updated": "2026-12-02T21:42:00.139Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -22,6 +22,33 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmx6niavu",
+   "name": "پلیور بافت scrubby",
+   "locked": false,
+   "category": "بافت",
+   "pinned": false,
+   "hidden": false,
+   "price": 2600000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری سایز ۳۶ تا ۴۶",
+   "height": "",
+   "material": "بافت موهر ترک، گرم بالا تمام کش",
+   "colors": "۲",
+   "pack": "۴ یا ۶",
+   "desc": "",
+   "images": [
+    "images/products/pmx6niavu-ad84f5.jpg",
+    "images/products/pmx6niavu-dgf2wd.jpg",
+    "images/products/pmx6niavu-hultn5.jpg",
+    "images/products/pmx6niavu-olyzk8.jpg",
+    "images/products/pmx6niavu-tuqm8a.jpg"
+   ],
+   "created": 1796247719316,
+   "updated": "2026-12-02T21:41:59.316Z"
+  },
   {
    "id": "a50106",
    "alsatId": "50106",
