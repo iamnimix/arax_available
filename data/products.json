@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:17:19.911Z",
+  "updated": "2026-12-02T20:17:35.561Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -540,7 +540,7 @@
   {
    "id": "a49678",
    "alsatId": "49678",
-   "category": "بالاتنه » هودی و دورس",
+   "category": "دورس و هودی",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -554,7 +554,7 @@
     "images/products/alsat-49678-7-be204fe6.jpg"
    ],
    "created": 1795858380818,
-   "updated": "2026-11-28T06:11:00Z",
+   "updated": "2026-12-02T20:17:34.211Z",
    "name": "دورس یقه گرد CHICAGO",
    "price": 1110000,
    "pack": "۷",
@@ -563,7 +563,10 @@
    "height": "",
    "material": "دورس حوله ای ویتکس با کیفیت",
    "code": "rx560000239287",
-   "desc": "دورس یقه گرد CHICAGO — برند آراکس| ARAX"
+   "desc": "دورس یقه گرد CHICAGO — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49662",
