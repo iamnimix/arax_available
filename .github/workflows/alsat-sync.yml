@@ -1,11 +1,15 @@
 name: افزودن محصول جدید آلسات
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '17 * * * *'        # هر ۱ ساعت
   workflow_dispatch:
     inputs:
       dry:
         description: 'اجرای آزمایشی (فقط گزارش بده، چیزی ذخیره نکن)'
+        type: boolean
+        default: false
+      fix_existing:
+        description: 'یک‌بار: دسته‌ها و قیمتِ محصولات قبلاً واردشده را اصلاح کن'
         type: boolean
         default: false
       import_all:
@@ -25,7 +29,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install pillow
-      - run: python tools/alsat_sync.py ${{ inputs.dry && '--dry' || '' }} ${{ inputs.import_all && '--import-all' || '' }}
+      - run: python tools/alsat_sync.py ${{ inputs.dry && '--dry' || '' }} ${{ inputs.import_all && '--import-all' || '' }} ${{ inputs.fix_existing && '--fix-existing' || '' }}
+        env:
+          MARKUP_PERCENT: '5.5'     # درصد افزایش قیمت نسبت به آلسات
+          PRICE_ROUND: '1000'       # گرد کردن قیمت نهایی به نزدیک‌ترین ۱۰۰۰ تومان
       - name: Commit changes
         run: |
           git config user.name "arax-sync"
