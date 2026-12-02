@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T09:05:18.171Z",
+  "updated": "2026-12-02T20:14:25.861Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -3091,7 +3091,7 @@
    "id": "pmw0g46a2",
    "name": "بافت سگ سوسیسی",
    "category": "بافت",
-   "pinned": true,
+   "pinned": false,
    "hidden": false,
    "price": 2298000,
    "priceUnit": "piece",
