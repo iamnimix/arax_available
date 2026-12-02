@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T08:35:56.808Z",
+  "updated": "2026-12-02T08:48:27.394Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -2337,7 +2337,7 @@
    "id": "pmwd9pvj2",
    "name": "جاگر دوکمر TOMMY",
    "category": "محصولات شلوار",
-   "pinned": true,
+   "pinned": false,
    "hidden": false,
    "price": 1580000,
    "priceUnit": "piece",
