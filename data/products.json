@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T08:48:45.156Z",
+  "updated": "2026-12-02T08:48:54.485Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -4445,7 +4445,7 @@
    "id": "pmvru5kzh",
    "name": "کت جین دکمه صدفی",
    "category": "محصولات جین",
-   "pinned": true,
+   "pinned": false,
    "hidden": false,
    "price": 2698000,
    "priceUnit": "piece",
