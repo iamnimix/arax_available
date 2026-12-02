@@ -1,9 +1,10 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:20:47.346Z",
+  "updated": "2026-12-02T20:20:53.470Z",
   "alsatIgnore": [
-   "49694"
+   "49694",
+   "49949"
   ]
  },
  "categories": [
@@ -195,30 +196,6 @@
    "material": "بافت آکریلیک",
    "code": "rx560000239303",
    "desc": "بافت پلو پرچمی — برند آراکس| ARAX"
-  },
-  {
-   "id": "a49949",
-   "alsatId": "49949",
-   "category": "بالاتنه » بافت",
-   "priceUnit": "piece",
-   "stock": 10,
-   "images": [
-    "images/products/alsat-49949-0-b074f6e2.jpg",
-    "images/products/alsat-49949-1-bc6e1d23.jpg",
-    "images/products/alsat-49949-2-64f4f6ad.jpg",
-    "images/products/alsat-49949-3-4340fb9b.jpg"
-   ],
-   "created": 1795960359410,
-   "updated": "2026-11-29T09:47:00Z",
-   "name": "بافت کاردیگن پولو راه راه",
-   "price": 2188000,
-   "pack": "۶",
-   "colors": "۳",
-   "sizing": "فری سایز",
-   "height": "",
-   "material": "بافت آکریلیک",
-   "code": "rx560000239302",
-   "desc": "بافت کاردیگن پولو راه راه — برند آراکس| ARAX"
   },
   {
    "id": "a49946",
