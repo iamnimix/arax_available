@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:16:56.859Z",
+  "updated": "2026-12-02T20:17:19.911Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -568,7 +568,7 @@
   {
    "id": "a49662",
    "alsatId": "49662",
-   "category": "بالاتنه » بافت",
+   "category": "بافت",
    "priceUnit": "piece",
    "stock": 0,
    "images": [
@@ -578,7 +578,7 @@
     "images/products/alsat-49662-3-69882536.jpg"
    ],
    "created": 1795858380818,
-   "updated": "2026-11-28T09:03:00Z",
+   "updated": "2026-12-02T20:17:18.548Z",
    "name": "بافت لوزی اکریل",
    "price": 2100000,
    "pack": "۶",
@@ -587,7 +587,10 @@
    "height": "",
    "material": "اکریل ترک",
    "code": "rx560000239286",
-   "desc": "بافت لوزی اکریل — برند آراکس| ARAX"
+   "desc": "بافت لوزی اکریل — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "pmwwj168s",
