@@ -144,6 +144,30 @@ def save_image(url, pid, k):
     return path
 
 KNOWN = os.getenv('KNOWN_FILE', 'data/alsat_known.json')
+CMAP = os.getenv('CATMAP_FILE', 'data/alsat_category_map.json')   # اختیاری: {"نام دسته در آلسات": "نام دسته‌ی من"}
+MARKUP = float(os.getenv('MARKUP_PERCENT', '5.5'))                 # درصد افزایش قیمت نسبت به آلسات
+ROUND = int(os.getenv('PRICE_ROUND', '1000'))                      # گرد کردن قیمت نهایی (تومان)
+SEP = re.compile(r'\s*[»›>/|]\s*')
+
+def mk_price(p):
+    p = int(p or 0)
+    if not p or not MARKUP: return p
+    return int(round(p * (1 + MARKUP / 100) / ROUND) * ROUND)
+
+def norm_cat(s): return re.sub(r'[\s\u200c]+', '', str(s or '')).replace('ي', 'ی').replace('ك', 'ک').lower()
+
+def load_cmap():
+    try: return json.load(open(CMAP, encoding='utf8'))
+    except Exception: return {}
+
+def resolve_category(name, cats, cmap):
+    """نام دسته در آلسات ← نام دسته‌ی خودمان. اولویت: جدول دستی، تطبیق کامل، تطبیق «آخرین بخش»، ساخت دسته‌ی جدید با آخرین بخش."""
+    if not name: return ''
+    target = cmap.get(name) or SEP.split(name)[-1].strip() or name
+    for c in cats:
+        if norm_cat(c) == norm_cat(target): return c
+    cats.append(target)
+    return target
 def now_iso(): return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 
 def load():
@@ -175,7 +199,7 @@ def run(dry=False, import_all=False):
     new = [i for i in ids if i not in known]
     if not new: log('محصول جدیدی در آلسات نیست.'); return 0
     log(f'{len(new)} محصول جدید پیدا شد.')
-    db = load(); have = {p.get('alsatId') for p in db['products'] if p.get('alsatId')}
+    db = load(); cmap = load_cmap(); have = {p.get('alsatId') for p in db['products'] if p.get('alsatId')}
     ign = set(map(str, db['settings'].get('alsatIgnore', [])))
     fresh = []; now_ms = int(time.time() * 1000)
     for pid in new:
@@ -187,11 +211,11 @@ def run(dry=False, import_all=False):
         if '/shop/' + SHOP.strip('/').split('/')[-1] not in info['brandUrl']: continue   # محصول فروشگاه دیگر
         if dry: log('➕ وارد می‌شد:', info['name']); continue
         imgs = [save_image(u, pid, k) for k, u in enumerate(info['images'][:10])]
-        p = {'id': 'a' + pid, 'alsatId': pid, 'category': info['category'], 'priceUnit': 'piece',
+        p = {'id': 'a' + pid, 'alsatId': pid, 'category': resolve_category(info['category'], db['categories'], cmap), 'priceUnit': 'piece',
              'stock': DEFAULT_STOCK if info['inStock'] else 0, 'images': imgs, 'created': now_ms,
              'updated': info['updatedSrc'] or now_iso()}
         for f in ['name', 'price', 'pack', 'colors', 'sizing', 'height', 'material', 'code', 'desc']: p[f] = info[f]
-        if info['category'] and info['category'] not in db['categories']: db['categories'].append(info['category'])
+        p['alsatPrice'] = info['price']; p['price'] = mk_price(info['price'])
         fresh.append(p); log('➕ جدید:', info['name'])
     if dry: log('🧪 اجرای آزمایشی: چیزی ذخیره نشد.'); return 0
     if fresh:
@@ -202,8 +226,25 @@ def run(dry=False, import_all=False):
     log(f'✅ پایان: {len(fresh)} محصول به ویترین اضافه شد.')
     return 0
 
+def fix_existing(dry=False):
+    """یک‌بار برای محصولاتِ قبلاً واردشده از آلسات: دسته‌ها را با دسته‌های خودمان یکی کن و قیمت +درصد را اعمال کن."""
+    db = load(); cmap = load_cmap(); ch = 0
+    for p in db['products']:
+        if not p.get('alsatId'): continue
+        new = resolve_category(p.get('category'), db['categories'], cmap)
+        if new != p.get('category'): log(f"دسته: «{p.get('category')}» ← «{new}» ({p['name']})"); p['category'] = new; ch += 1
+        if 'alsatPrice' not in p and MARKUP:
+            p['alsatPrice'] = p['price']; p['price'] = mk_price(p['price']); log(f"قیمت: {p['alsatPrice']:,} ← {p['price']:,} ({p['name']})"); ch += 1
+    used = {p.get('category') for p in db['products']}
+    db['categories'] = [c for c in db['categories'] if c in used or not SEP.search(c)]
+    if not ch: log('چیزی برای اصلاح نبود.'); return 0
+    if dry: log('🧪 آزمایشی: ذخیره نشد.'); return 0
+    db['settings']['updated'] = now_iso()
+    json.dump(db, open(DATA, 'w', encoding='utf8'), ensure_ascii=False, indent=1); log(f'✅ {ch} اصلاح انجام شد.'); return 0
+
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('--file'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--import-all', action='store_true'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('--file'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--import-all', action='store_true'); ap.add_argument('--fix-existing', action='store_true'); a = ap.parse_args()
+    if a.fix_existing: sys.exit(fix_existing(a.dry))
     if a.file:
         print(json.dumps(parse_product(open(a.file, encoding='utf8').read()), ensure_ascii=False, indent=1)); sys.exit(0)
     try: sys.exit(run(a.dry, a.import_all))
