@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:21:01.933Z",
+  "updated": "2026-12-02T20:21:16.630Z",
   "alsatIgnore": [
    "49694",
    "49949"
@@ -153,7 +153,7 @@
   {
    "id": "a49954",
    "alsatId": "49954",
-   "category": "بالاتنه » هودی و دورس",
+   "category": "دورس و هودی",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -163,7 +163,7 @@
     "images/products/alsat-49954-3-73432a1c.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T09:47:00Z",
+   "updated": "2026-12-02T20:21:15.275Z",
    "name": "دورس TH",
    "price": 2298000,
    "pack": "۴",
@@ -172,7 +172,10 @@
    "height": "",
    "material": "جنس پنبه دورس سه نخ",
    "code": "rx560000239304",
-   "desc": "فیری سایز از 36تا48"
+   "desc": "فیری سایز از 36تا48",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49952",
