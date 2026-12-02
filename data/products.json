@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T21:37:03.227Z",
+  "updated": "2026-12-02T21:37:06.882Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -23,8 +23,7 @@
   "بالاتنه » شومیز‌",
   "بالاتنه » کاپشن و پافر",
   "ست » راحتی",
-  "بالاتنه » هودی و دورس",
-  "بالاتنه » بافت"
+  "بالاتنه » هودی و دورس"
  ],
  "products": [
   {
@@ -79,7 +78,7 @@
   {
    "id": "a49962",
    "alsatId": "49962",
-   "category": "بالاتنه » بافت",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -101,7 +100,7 @@
   {
    "id": "a49959",
    "alsatId": "49959",
-   "category": "بالاتنه » بافت",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -124,7 +123,7 @@
   {
    "id": "a49958",
    "alsatId": "49958",
-   "category": "بالاتنه » بافت",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -172,7 +171,7 @@
   {
    "id": "a49952",
    "alsatId": "49952",
-   "category": "بالاتنه » بافت",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -195,7 +194,7 @@
   {
    "id": "a49949",
    "alsatId": "49949",
-   "category": "بالاتنه » بافت",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -219,7 +218,7 @@
   {
    "id": "a49946",
    "alsatId": "49946",
-   "category": "بالاتنه » بافت",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -243,7 +242,7 @@
   {
    "id": "a49938",
    "alsatId": "49938",
-   "category": "بالاتنه » بافت",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -289,7 +288,7 @@
   {
    "id": "a49909",
    "alsatId": "49909",
-   "category": "بالاتنه » بافت",
+   "category": "",
    "priceUnit": "piece",
    "stock": 10,
    "images": [
@@ -564,7 +563,7 @@
   {
    "id": "a49662",
    "alsatId": "49662",
-   "category": "بالاتنه » بافت",
+   "category": "",
    "priceUnit": "piece",
    "stock": 0,
    "images": [
