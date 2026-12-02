@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-02T20:21:16.630Z",
+  "updated": "2026-12-02T20:21:29.026Z",
   "alsatIgnore": [
    "49694",
    "49949"
@@ -32,6 +32,27 @@
   "بالاتنه » پالتو و بارانی"
  ],
  "products": [
+  {
+   "id": "pmx6kmyb1",
+   "name": "بافت پلوشرت دکمه دار (کپی)",
+   "locked": false,
+   "category": "بافت",
+   "pinned": false,
+   "hidden": false,
+   "price": 1798000,
+   "priceUnit": "piece",
+   "stock": 10,
+   "code": "rx560000239306",
+   "sizing": "فری سایز",
+   "height": "",
+   "material": "بافت آکریلیک",
+   "colors": "۴",
+   "pack": "۸",
+   "desc": "بافت پلوشرت دکمه دار — برند آراکس| ARAX",
+   "images": [],
+   "created": 1796242887469,
+   "updated": "2026-12-02T20:21:27.469Z"
+  },
   {
    "id": "a50106",
    "alsatId": "50106",
