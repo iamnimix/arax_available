@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T20:00:26.819Z",
+  "updated": "2026-12-03T20:01:55.871Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,34 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmx7zdfdn",
+   "name": "بافت سنتی قواره لش",
+   "locked": false,
+   "category": "بافت",
+   "pinned": false,
+   "hidden": false,
+   "price": 2598000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "اکریل گرم بالا ترک",
+   "colors": "۴",
+   "pack": "۴",
+   "desc": "",
+   "images": [
+    "images/products/pmx7zdfdn-4m6x9b.jpg",
+    "images/products/pmx7zdfdn-uzedvc.jpg",
+    "images/products/pmx7zdfdn-d9w4zb.jpg",
+    "images/products/pmx7zdfdn-z0eryo.jpg",
+    "images/products/pmx7zdfdn-r0nfyj.jpg",
+    "images/products/pmx7zdfdn-v2jjwd.jpg"
+   ],
+   "created": 1796328115077,
+   "updated": "2026-12-03T20:01:55.077Z"
+  },
   {
    "id": "pmx7zbmgg",
    "name": "جوراب شلواری سه بعدی داخل کرک",
