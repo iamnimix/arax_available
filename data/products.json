@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T20:06:36.243Z",
+  "updated": "2026-12-03T20:06:20.912Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,108 +23,6 @@
   "پالتو"
  ],
  "products": [
-  {
-   "id": "pmx7zjmg9",
-   "name": "پلو دورس رینگی",
-   "locked": false,
-   "category": "دورس و هودی",
-   "pinned": false,
-   "hidden": false,
-   "price": 998000,
-   "priceUnit": "piece",
-   "stock": 5,
-   "code": "",
-   "sizing": "فری",
-   "height": "",
-   "material": "یک رو پنبه",
-   "colors": "۵",
-   "pack": "۵",
-   "desc": "",
-   "images": [
-    "images/products/pmx7zjmg9-70yoyd.jpg"
-   ],
-   "created": 1796328395359,
-   "updated": "2026-12-03T20:06:35.359Z"
-  },
-  {
-   "id": "pmx7zikdw",
-   "name": "دورس پنبه رینگی",
-   "locked": false,
-   "category": "دورس و هودی",
-   "pinned": false,
-   "hidden": false,
-   "price": 998000,
-   "priceUnit": "piece",
-   "stock": 5,
-   "code": "",
-   "sizing": "فری",
-   "height": "",
-   "material": "یک رو پنبه",
-   "colors": "۵",
-   "pack": "۵",
-   "desc": "",
-   "images": [
-    "images/products/pmx7zikdw-rn4dc4.jpg",
-    "images/products/pmx7zikdw-jclsxg.jpg"
-   ],
-   "created": 1796328347280,
-   "updated": "2026-12-03T20:05:47.280Z"
-  },
-  {
-   "id": "pmx7zh7ih",
-   "name": "سویشرت کلاه دار",
-   "locked": false,
-   "category": "دورس و هودی",
-   "pinned": false,
-   "hidden": false,
-   "price": 1398000,
-   "priceUnit": "piece",
-   "stock": 5,
-   "code": "",
-   "sizing": "فری",
-   "height": "",
-   "material": "دورس حوله ای داخل کرک",
-   "colors": "۵",
-   "pack": "۵",
-   "desc": "",
-   "images": [
-    "images/products/pmx7zh7ih-4k4tv6.jpg",
-    "images/products/pmx7zh7ih-pbxnro.jpg",
-    "images/products/pmx7zh7ih-fgz3ew.jpg",
-    "images/products/pmx7zh7ih-ixj9k7.jpg",
-    "images/products/pmx7zh7ih-rdb7yn.jpg",
-    "images/products/pmx7zh7ih-1uspew.jpg"
-   ],
-   "created": 1796328290324,
-   "updated": "2026-12-03T20:04:50.324Z"
-  },
-  {
-   "id": "pmx7zfaeg",
-   "name": "پلوشرت بافت لوزی",
-   "locked": false,
-   "category": "بافت",
-   "pinned": false,
-   "hidden": false,
-   "price": 2100000,
-   "priceUnit": "piece",
-   "stock": 5,
-   "code": "",
-   "sizing": "فری",
-   "height": "",
-   "material": "اکریل ترک",
-   "colors": "۳",
-   "pack": "۶",
-   "desc": "",
-   "images": [
-    "images/products/pmx7zfaeg-bxzvqs.jpg",
-    "images/products/pmx7zfaeg-wwzlcg.jpg",
-    "images/products/pmx7zfaeg-nwc3hn.jpg",
-    "images/products/pmx7zfaeg-t4ok4v.jpg",
-    "images/products/pmx7zfaeg-p8mz82.jpg"
-   ],
-   "created": 1796328202337,
-   "updated": "2026-12-03T20:03:22.337Z"
-  },
   {
    "id": "pmx7zdfdn",
    "name": "بافت سنتی قواره لش",
@@ -248,9 +146,9 @@
     "images/products/alsat-50106-4-28138633.jpg"
    ],
    "created": 1796043687353,
-   "updated": "2026-12-02T21:38:06.994Z",
+   "updated": "2026-12-03T20:05:19.089Z",
    "name": "ترنچ کت آوا",
-   "price": 3110000,
+   "price": 2950000,
    "pack": "۴",
    "colors": "۴",
    "sizing": "فری سایز",
@@ -275,16 +173,19 @@
     "images/products/alsat-50105-3-076b524a.jpg"
    ],
    "created": 1796043687353,
-   "updated": "2026-11-30T07:03:00Z",
+   "updated": "2026-12-03T20:06:18.336Z",
    "name": "پالتو بلند ناردین",
-   "price": 3480000,
+   "price": 3299000,
    "pack": "۴",
    "colors": "۴",
    "sizing": "فری سایز",
    "height": "",
    "material": "فوتر دو تن کش",
    "code": "rx560000239309",
-   "desc": "پالتو بلند ناردین — برند آراکس| ARAX"
+   "desc": "پالتو بلند ناردین — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49959",
