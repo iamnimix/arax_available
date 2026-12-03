@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T19:53:49.046Z",
+  "updated": "2026-12-03T19:58:58.058Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,36 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmx7z9j1q",
+   "name": "ست سویشرت و کیف کلاهدار",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 1895000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "دورس حوله ای داخل کرک",
+   "colors": "۶",
+   "pack": "۶",
+   "desc": "",
+   "images": [
+    "images/products/pmx7z9j1q-bj19i7.jpg",
+    "images/products/pmx7z9j1q-jbxft8.jpg",
+    "images/products/pmx7z9j1q-5mb220.jpg",
+    "images/products/pmx7z9j1q-ezs0d7.jpg",
+    "images/products/pmx7z9j1q-fyi80j.jpg",
+    "images/products/pmx7z9j1q-91w8d9.jpg",
+    "images/products/pmx7z9j1q-44i5h5.jpg",
+    "images/products/pmx7z9j1q-ukt25m.jpg"
+   ],
+   "created": 1796327937044,
+   "updated": "2026-12-03T19:58:57.044Z"
+  },
   {
    "id": "pmx6niavu",
    "name": "پلیور بافت scrubby",
