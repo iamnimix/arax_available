@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T17:04:31.319Z",
+  "updated": "2026-12-03T17:04:38.857Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -4231,7 +4231,7 @@
    "category": "محصولات جین",
    "pinned": false,
    "price": 2898000,
-   "stock": 2,
+   "stock": 0,
    "material": "جین براش درجه ۱",
    "colors": "1",
    "pack": "4",
@@ -4242,7 +4242,7 @@
     "images/products/pmvrwe6lb-2zqa7d.jpg",
     "images/products/pmvrwe6lb-6wbspj.jpg"
    ],
-   "updated": "2026-10-28T09:14:26.056Z"
+   "updated": "2026-12-03T17:04:36.880Z"
   },
   {
    "id": "pmvrwcyos",
