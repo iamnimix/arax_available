@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T17:06:02.250Z",
+  "updated": "2026-12-03T17:06:15.425Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -2346,32 +2346,6 @@
    ],
    "created": 1794424173520,
    "updated": "2026-11-11T19:09:33.521Z"
-  },
-  {
-   "id": "pmwcbzxwr",
-   "name": "جاگر لش عروسکی",
-   "category": "محصولات شلوار",
-   "pinned": false,
-   "hidden": false,
-   "price": 1450000,
-   "priceUnit": "piece",
-   "stock": 5,
-   "material": "حوله ای داخل کرکی با کیفیت",
-   "colors": "1",
-   "pack": "4",
-   "desc": "سایز: فری‌سایز (۳۶ تا ۴۴)",
-   "images": [
-    "images/products/pmwcbzxwr-patu97.jpg",
-    "images/products/pmwcbzxwr-70dtvn.jpg",
-    "images/products/pmwcbzxwr-ma69gb.jpg",
-    "images/products/pmwcbzxwr-4ecw3n.jpg",
-    "images/products/pmwcbzxwr-sahr2y.jpg",
-    "images/products/pmwcbzxwr-ac50uc.jpg",
-    "images/products/pmwcbzxwr-n1zlsi.jpg",
-    "images/products/pmwcbzxwr-q2nrkk.jpg"
-   ],
-   "created": 1794414417253,
-   "updated": "2026-11-11T16:26:57.253Z"
   },
   {
    "id": "pmwbscfza",
