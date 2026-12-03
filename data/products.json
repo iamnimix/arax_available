@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T17:05:14.746Z",
+  "updated": "2026-12-03T17:05:16.601Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -3627,38 +3627,39 @@
    "updated": "2026-10-31T09:45:39.470Z"
   },
   {
-   "id": "pmvw69dnj",
-   "name": "ست لانگ اسلیو جاگر",
+   "id": "pmvv3oqac",
+   "name": "ست دورس شلوار",
    "category": "محصولات ست",
    "pinned": false,
-   "price": 2298000,
-   "stock": 2,
-   "material": "دورس دو نخ پنبه",
-   "colors": "3",
-   "pack": "3",
-   "desc": "سایز: فری سایز 36 تا 46",
+   "price": 2198000,
+   "stock": 10,
+   "material": "دورس اسپان داخل کرک با کیفیت",
+   "colors": "۴",
+   "pack": "۴",
+   "desc": "",
    "images": [
-    "images/products/pmvw69dnj-knyk9z.jpg",
-    "images/products/pmvw69dnj-3h19va.jpg",
-    "images/products/pmvw69dnj-7xpj7v.jpg"
+    "images/products/pmvv3oqac-rq38fk.jpg",
+    "images/products/pmvv3oqac-kskmrh.jpg",
+    "images/products/pmvv3oqac-ac9nf7.jpg",
+    "images/products/pmvv3oqac-fktgwr.jpg"
    ],
-   "updated": "2026-10-31T09:01:40.388Z"
+   "updated": "2026-10-30T15:01:54.583Z"
   },
   {
-   "id": "pmvv3npac",
+   "id": "pmvv3mslu",
    "name": "دورس پنبه",
    "category": "دورس و هودی",
    "pinned": false,
    "price": 1100000,
    "stock": 5,
-   "material": "دورس دو نخ پنبه",
+   "material": "دورس پنبه دو نخ",
    "colors": "۵",
    "pack": "۵",
    "desc": "",
    "images": [
-    "images/products/pmvv3npac-xiy76r.jpg"
+    "images/products/pmvv3mslu-gl3ykt.jpg"
    ],
-   "updated": "2026-10-30T15:01:01.804Z"
+   "updated": "2026-10-30T15:00:18.986Z"
   },
   {
    "id": "pmvv3m1fw",
