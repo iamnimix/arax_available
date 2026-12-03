@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T17:05:16.601Z",
+  "updated": "2026-12-03T17:05:33.243Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -3355,24 +3355,6 @@
     "images/products/pmvxvffez-ofykrj.jpg"
    ],
    "updated": "2026-11-01T13:34:11.869Z"
-  },
-  {
-   "id": "pmvxtfl0j",
-   "name": "بامبر  جکت مغزی دوزی FORD",
-   "category": "بامبر و ترنچ کت",
-   "pinned": false,
-   "price": 2798000,
-   "stock": 2,
-   "material": "کتان زارا",
-   "colors": "1",
-   "pack": "4",
-   "desc": "تمام کار استرکشی شده\nتمام کار گلدوزی شده\nدمپا و مچ کشبافت پنبه\n  \n📌سایز: فری‌سایز (  ۳۸تا۴۴ )\nقد کار 60",
-   "images": [
-    "images/products/pmvxtfl0j-uvzney.jpg",
-    "images/products/pmvxtfl0j-4z3lq4.jpg",
-    "images/products/pmvxtfl0j-lcuvfy.jpg"
-   ],
-   "updated": "2026-11-01T12:38:07.298Z"
   },
   {
    "id": "pmvxi85lb",
