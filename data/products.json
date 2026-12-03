@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T20:08:04.185Z",
+  "updated": "2026-12-03T20:09:51.821Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -245,7 +245,7 @@
    "alsatId": "49954",
    "category": "",
    "priceUnit": "piece",
-   "stock": 10,
+   "stock": 0,
    "images": [
     "images/products/alsat-49954-0-2a7ecc5d.jpg",
     "images/products/alsat-49954-1-685f8e03.jpg",
@@ -253,7 +253,7 @@
     "images/products/alsat-49954-3-73432a1c.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T09:47:00Z",
+   "updated": "2026-12-03T20:09:49.333Z",
    "name": "دورس TH",
    "price": 2298000,
    "pack": "۴",
