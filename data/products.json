@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T17:04:22.769Z",
+  "updated": "2026-12-03T17:04:25.828Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -4318,21 +4318,6 @@
     "images/products/pmvrvj4t8-jn61tx.jpg"
    ],
    "updated": "2026-10-28T08:50:16.928Z"
-  },
-  {
-   "id": "pmvrvdsdf",
-   "name": "دورس تک RED LABLE",
-   "category": "دورس و هودی",
-   "price": 1998000,
-   "stock": 2,
-   "material": "دورس پنبه سه نخ سفارشی مغزی دوزی شده",
-   "colors": "5",
-   "pack": "5",
-   "desc": "سایز: فری‌سایز (۳۸ تا ۴۴)\nقد کار ۶۰",
-   "images": [
-    "images/products/pmvrvdsdf-vr6z0b.jpg"
-   ],
-   "updated": "2026-10-28T08:46:03.133Z"
   },
   {
    "id": "pmvrv1d5t",
