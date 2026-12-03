@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T16:54:11.787Z",
+  "updated": "2026-12-03T16:54:27.877Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -1409,7 +1409,7 @@
    "id": "pmwn6w4wd",
    "name": "بافت کاردیگن پلو",
    "category": "بافت",
-   "pinned": false,
+   "pinned": true,
    "hidden": false,
    "price": 2098000,
    "priceUnit": "piece",
