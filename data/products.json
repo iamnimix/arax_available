@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T20:07:25.724Z",
+  "updated": "2026-12-03T20:08:04.185Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -226,16 +226,19 @@
     "images/products/alsat-49958-3-827e4cd7.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T09:47:00Z",
+   "updated": "2026-12-03T20:07:57.008Z",
    "name": "بافت پلوشرت دکمه دار",
-   "price": 1798000,
+   "price": 1720000,
    "pack": "۸",
    "colors": "۴",
    "sizing": "فری سایز",
    "height": "",
    "material": "بافت آکریلیک",
    "code": "rx560000239306",
-   "desc": "بافت پلوشرت دکمه دار — برند آراکس| ARAX"
+   "desc": "بافت پلوشرت دکمه دار — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49954",
