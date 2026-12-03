@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T20:01:55.871Z",
+  "updated": "2026-12-03T20:03:23.174Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,33 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmx7zfaeg",
+   "name": "پلوشرت بافت لوزی",
+   "locked": false,
+   "category": "بافت",
+   "pinned": false,
+   "hidden": false,
+   "price": 2100000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "اکریل ترک",
+   "colors": "۳",
+   "pack": "۶",
+   "desc": "",
+   "images": [
+    "images/products/pmx7zfaeg-bxzvqs.jpg",
+    "images/products/pmx7zfaeg-wwzlcg.jpg",
+    "images/products/pmx7zfaeg-nwc3hn.jpg",
+    "images/products/pmx7zfaeg-t4ok4v.jpg",
+    "images/products/pmx7zfaeg-p8mz82.jpg"
+   ],
+   "created": 1796328202337,
+   "updated": "2026-12-03T20:03:22.337Z"
+  },
   {
    "id": "pmx7zdfdn",
    "name": "بافت سنتی قواره لش",
