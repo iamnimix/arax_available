@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T17:05:51.857Z",
+  "updated": "2026-12-03T17:05:54.860Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -2840,26 +2840,6 @@
     "images/products/pmw384xji-b07088.jpg"
    ],
    "updated": "2026-11-05T07:28:40.409Z"
-  },
-  {
-   "id": "pmw1u5ihx",
-   "name": "بافت ظریف یقه گرد",
-   "category": "بافت",
-   "pinned": false,
-   "price": 1550000,
-   "stock": 1,
-   "material": "اکریل ترک نرم لطیف",
-   "colors": "۵",
-   "pack": "۵",
-   "desc": "",
-   "images": [
-    "images/products/pmw1u5ihx-r2hbaf.jpg",
-    "images/products/pmw1u5ihx-ott53i.jpg",
-    "images/products/pmw1u5ihx-4cc9y2.jpg",
-    "images/products/pmw1u5ihx-h959uc.jpg",
-    "images/products/pmw1u5ihx-xxlljj.jpg"
-   ],
-   "updated": "2026-11-04T08:09:27.889Z"
   },
   {
    "id": "pmw1u3ztj",
