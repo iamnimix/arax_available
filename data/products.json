@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T19:58:58.058Z",
+  "updated": "2026-12-03T20:00:26.819Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,30 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmx7zbmgg",
+   "name": "جوراب شلواری سه بعدی داخل کرک",
+   "locked": false,
+   "category": "محصولات شلوار",
+   "pinned": false,
+   "hidden": false,
+   "price": 1198000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "داخل کرک",
+   "colors": "۱",
+   "pack": "۶",
+   "desc": "",
+   "images": [
+    "images/products/pmx7zbmgg-nf7qoi.jpg",
+    "images/products/pmx7zbmgg-ffln3r.jpg"
+   ],
+   "created": 1796328025616,
+   "updated": "2026-12-03T20:00:25.616Z"
+  },
   {
    "id": "pmx7z9j1q",
    "name": "ست سویشرت و کیف کلاهدار",
