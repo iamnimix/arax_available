@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T20:03:23.174Z",
+  "updated": "2026-12-03T20:04:51.149Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,34 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmx7zh7ih",
+   "name": "سویشرت کلاه دار",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1398000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "دورس حوله ای داخل کرک",
+   "colors": "۵",
+   "pack": "۵",
+   "desc": "",
+   "images": [
+    "images/products/pmx7zh7ih-4k4tv6.jpg",
+    "images/products/pmx7zh7ih-pbxnro.jpg",
+    "images/products/pmx7zh7ih-fgz3ew.jpg",
+    "images/products/pmx7zh7ih-ixj9k7.jpg",
+    "images/products/pmx7zh7ih-rdb7yn.jpg",
+    "images/products/pmx7zh7ih-1uspew.jpg"
+   ],
+   "created": 1796328290324,
+   "updated": "2026-12-03T20:04:50.324Z"
+  },
   {
    "id": "pmx7zfaeg",
    "name": "پلوشرت بافت لوزی",
