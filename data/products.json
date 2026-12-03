@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T08:23:10.090Z",
+  "updated": "2026-12-03T08:23:25.238Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -106,13 +106,13 @@
    "alsatId": "49962",
    "category": "",
    "priceUnit": "piece",
-   "stock": 10,
+   "stock": 0,
    "images": [
     "images/products/alsat-49962-0-1b781fb4.jpg",
     "images/products/alsat-49962-1-169c8cce.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T07:30:00Z",
+   "updated": "2026-12-03T08:23:23.243Z",
    "name": "کراپ بافت",
    "price": 887000,
    "pack": "۵",
