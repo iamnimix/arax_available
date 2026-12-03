@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T08:23:25.238Z",
+  "updated": "2026-12-03T16:53:31.991Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -3284,7 +3284,7 @@
    "id": "pmvyag85u",
    "name": "بافت پینترستی",
    "category": "بافت",
-   "pinned": true,
+   "pinned": false,
    "price": 2150000,
    "stock": 2,
    "material": "آکریل نخ ترک🇹🇷",
