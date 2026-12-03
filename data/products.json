@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T17:04:08.961Z",
+  "updated": "2026-12-03T17:04:15.060Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -4366,24 +4366,6 @@
     "images/products/pmvrv1d5t-6a882m.jpg"
    ],
    "updated": "2026-10-28T08:36:27.876Z"
-  },
-  {
-   "id": "pmvruwcjf",
-   "name": "دورس چاپی",
-   "category": "دورس و هودی",
-   "price": 1098000,
-   "stock": 2,
-   "material": "دورس سه نخ پنبه",
-   "colors": "۵",
-   "pack": "۶",
-   "desc": "",
-   "images": [
-    "images/products/pmvruwcjf-5b8mp3.jpg",
-    "images/products/pmvruwcjf-7v1pki.jpg",
-    "images/products/pmvruwcjf-uhjgcg.jpg",
-    "images/products/pmvruwcjf-hfouws.jpg"
-   ],
-   "updated": "2026-10-28T08:32:35.984Z"
   },
   {
    "id": "pmvruszu8",
