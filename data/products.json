@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T17:05:05.921Z",
+  "updated": "2026-12-03T17:05:08.813Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -3710,22 +3710,6 @@
     "images/products/pmvv3m1fw-5o8eer.jpg"
    ],
    "updated": "2026-10-30T14:59:43.558Z"
-  },
-  {
-   "id": "pmvv3l9fb",
-   "name": "دورس پنبه",
-   "category": "دورس و هودی",
-   "pinned": false,
-   "price": 1100000,
-   "stock": 3,
-   "material": "دورس دو نخ پنبه",
-   "colors": "۵",
-   "pack": "۵",
-   "desc": "",
-   "images": [
-    "images/products/pmvv3l9fb-x0tszj.jpg"
-   ],
-   "updated": "2026-10-30T14:59:07.524Z"
   },
   {
    "id": "pmvv3k8z9",
