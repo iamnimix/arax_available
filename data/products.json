@@ -1,9 +1,10 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T17:06:31.630Z",
+  "updated": "2026-12-03T19:53:49.046Z",
   "alsatIgnore": [
-   "49694"
+   "49694",
+   "49962"
   ]
  },
  "categories": [
@@ -100,28 +101,6 @@
    "material": "فوتر دو تن کش",
    "code": "rx560000239309",
    "desc": "پالتو بلند ناردین — برند آراکس| ARAX"
-  },
-  {
-   "id": "a49962",
-   "alsatId": "49962",
-   "category": "",
-   "priceUnit": "piece",
-   "stock": 0,
-   "images": [
-    "images/products/alsat-49962-0-1b781fb4.jpg",
-    "images/products/alsat-49962-1-169c8cce.jpg"
-   ],
-   "created": 1795960359410,
-   "updated": "2026-12-03T08:23:23.243Z",
-   "name": "کراپ بافت",
-   "price": 887000,
-   "pack": "۵",
-   "colors": "۵",
-   "sizing": "فری سایز",
-   "height": "50",
-   "material": "بافت وارداتی",
-   "code": "rx560000239308",
-   "desc": "فری سایز 36 تا46"
   },
   {
    "id": "a49959",
