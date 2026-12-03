@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T17:05:33.243Z",
+  "updated": "2026-12-03T17:05:42.983Z",
   "alsatIgnore": [
    "49694"
   ]
@@ -3145,25 +3145,6 @@
     "images/products/pmw0dgsu5-sgcbq8.jpg"
    ],
    "updated": "2026-11-25T19:35:55.363Z"
-  },
-  {
-   "id": "pmvz1l9pc",
-   "name": "بلوز بافت سنتی",
-   "category": "بافت",
-   "pinned": false,
-   "price": 1950000,
-   "stock": 0,
-   "material": "نخ آکریل",
-   "colors": "4",
-   "pack": "4",
-   "desc": "📌سایز: فری‌سایز (۳۶ تا ۴۴)",
-   "images": [
-    "images/products/pmvz1l9pc-bj7zsx.jpg",
-    "images/products/pmvz1l9pc-ml4x3d.jpg",
-    "images/products/pmvz1l9pc-qtyrl7.jpg",
-    "images/products/pmvz1l9pc-2m8yop.jpg"
-   ],
-   "updated": "2026-11-18T20:43:21.437Z"
   },
   {
    "id": "pmvywt5o4",
