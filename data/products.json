@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-05T06:16:30.952Z",
+  "updated": "2026-12-05T06:43:31.391Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,34 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxa1qdzf",
+   "name": "سویشرت تیکه دوزی",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1398000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "دورس حوله داخل کرک",
+   "colors": "۵",
+   "pack": "۵",
+   "desc": "",
+   "images": [
+    "images/products/pmxa1qdzf-d7hf1u.jpg",
+    "images/products/pmxa1qdzf-clvjkj.jpg",
+    "images/products/pmxa1qdzf-nupjsu.jpg",
+    "images/products/pmxa1qdzf-xn1zps.jpg",
+    "images/products/pmxa1qdzf-9v1j3i.jpg",
+    "images/products/pmxa1qdzf-g8sa5m.jpg"
+   ],
+   "created": 1796453010487,
+   "updated": "2026-12-05T06:43:30.487Z"
+  },
   {
    "id": "pmxa0rq1r",
    "name": "کراپ دورس کلاه‌دار",
