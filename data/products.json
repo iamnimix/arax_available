@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-05T06:43:31.391Z",
+  "updated": "2026-12-05T06:51:27.373Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,38 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxa20bc8",
+   "name": "سویشرت پلنگ صورتی",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1595000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "دورس حوله ای داخل کرک",
+   "colors": "۶",
+   "pack": "۶",
+   "desc": "",
+   "images": [
+    "images/products/pmxa20bc8-lqxdai.jpg",
+    "images/products/pmxa20bc8-xwidc3.jpg",
+    "images/products/pmxa20bc8-w95a87.jpg",
+    "images/products/pmxa20bc8-m2pzp3.jpg",
+    "images/products/pmxa20bc8-gmeipo.jpg",
+    "images/products/pmxa20bc8-hvpzmh.jpg",
+    "images/products/pmxa20bc8-yd3fhk.jpg",
+    "images/products/pmxa20bc8-3tr8jg.jpg",
+    "images/products/pmxa20bc8-xc2m1d.jpg",
+    "images/products/pmxa20bc8-wbzc2l.jpg"
+   ],
+   "created": 1796453486460,
+   "updated": "2026-12-05T06:51:26.460Z"
+  },
   {
    "id": "pmxa1qdzf",
    "name": "سویشرت تیکه دوزی",
