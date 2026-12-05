@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-05T06:58:26.066Z",
+  "updated": "2026-12-05T07:41:54.581Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,36 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxa3tdwq",
+   "name": "ست دورس پلو و جاگر",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 3998000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "دورس سه نخ داخل کرکی",
+   "colors": "۴",
+   "pack": "۴",
+   "desc": "",
+   "images": [
+    "images/products/pmxa3tdwq-vyosks.jpg",
+    "images/products/pmxa3tdwq-1lf39n.jpg",
+    "images/products/pmxa3tdwq-zyyydr.jpg",
+    "images/products/pmxa3tdwq-94s453.jpg",
+    "images/products/pmxa3tdwq-biewt1.jpg",
+    "images/products/pmxa3tdwq-bx9paz.jpg",
+    "images/products/pmxa3tdwq-syugdf.jpg",
+    "images/products/pmxa3tdwq-971wy1.jpg"
+   ],
+   "created": 1796456513610,
+   "updated": "2026-12-05T07:41:53.610Z"
+  },
   {
    "id": "pmxa298j0",
    "name": "سویشرت پلنگ صورتی",
