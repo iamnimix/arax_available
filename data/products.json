@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-03T20:09:51.821Z",
+  "updated": "2026-12-05T06:16:30.952Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,33 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxa0rq1r",
+   "name": "کراپ دورس کلاه‌دار",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1298000,
+   "priceUnit": "piece",
+   "stock": 10,
+   "code": "",
+   "sizing": "فری سایز 36 تا 46",
+   "height": "✅قد: 55 سانت ✅عرض: 65 سانت",
+   "material": "دورس دو نخ پنبه گلوبال",
+   "colors": "5",
+   "pack": "6",
+   "desc": "طوسی دوبل",
+   "images": [
+    "images/products/pmxa0rq1r-06omqx.jpg",
+    "images/products/pmxa0rq1r-buqwds.jpg",
+    "images/products/pmxa0rq1r-gzzva4.jpg",
+    "images/products/pmxa0rq1r-47yat4.jpg",
+    "images/products/pmxa0rq1r-6hvasf.jpg"
+   ],
+   "created": 1796451390113,
+   "updated": "2026-12-05T06:16:30.113Z"
+  },
   {
    "id": "pmx7zdfdn",
    "name": "بافت سنتی قواره لش",
