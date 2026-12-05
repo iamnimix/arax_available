@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-05T06:51:27.373Z",
+  "updated": "2026-12-05T06:58:26.066Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -24,7 +24,7 @@
  ],
  "products": [
   {
-   "id": "pmxa20bc8",
+   "id": "pmxa298j0",
    "name": "سویشرت پلنگ صورتی",
    "locked": false,
    "category": "دورس و هودی",
@@ -41,19 +41,19 @@
    "pack": "۶",
    "desc": "",
    "images": [
-    "images/products/pmxa20bc8-lqxdai.jpg",
-    "images/products/pmxa20bc8-xwidc3.jpg",
-    "images/products/pmxa20bc8-w95a87.jpg",
-    "images/products/pmxa20bc8-m2pzp3.jpg",
-    "images/products/pmxa20bc8-gmeipo.jpg",
-    "images/products/pmxa20bc8-hvpzmh.jpg",
-    "images/products/pmxa20bc8-yd3fhk.jpg",
-    "images/products/pmxa20bc8-3tr8jg.jpg",
-    "images/products/pmxa20bc8-xc2m1d.jpg",
-    "images/products/pmxa20bc8-wbzc2l.jpg"
+    "images/products/pmxa298j0-imd3tu.jpg",
+    "images/products/pmxa298j0-ux5bmp.jpg",
+    "images/products/pmxa298j0-ezm76a.jpg",
+    "images/products/pmxa298j0-xv46ez.jpg",
+    "images/products/pmxa298j0-ix041j.jpg",
+    "images/products/pmxa298j0-lynr03.jpg",
+    "images/products/pmxa298j0-34m6pq.jpg",
+    "images/products/pmxa298j0-0n90ha.jpg",
+    "images/products/pmxa298j0-fs7hr1.jpg",
+    "images/products/pmxa298j0-xsiehu.jpg"
    ],
-   "created": 1796453486460,
-   "updated": "2026-12-05T06:51:26.460Z"
+   "created": 1796453903778,
+   "updated": "2026-12-05T06:58:23.778Z"
   },
   {
    "id": "pmxa1qdzf",
