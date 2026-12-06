@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:15:51.897Z",
+  "updated": "2026-12-06T22:17:44.426Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,34 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcejm2s",
+   "name": "ست کروم هاتز",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 1998000,
+   "priceUnit": "piece",
+   "stock": 15,
+   "code": "",
+   "sizing": "فری سایز ۳۶ تا ۴۶",
+   "height": "",
+   "material": "دورس داخل کرک باکیفیت",
+   "colors": "۶",
+   "pack": "۶",
+   "desc": "",
+   "images": [
+    "images/products/pmxcejm2s-35w1cv.jpg",
+    "images/products/pmxcejm2s-smge7e.jpg",
+    "images/products/pmxcejm2s-90cuaj.jpg",
+    "images/products/pmxcejm2s-5d29ne.jpg",
+    "images/products/pmxcejm2s-qy8xp2.jpg",
+    "images/products/pmxcejm2s-w393j6.jpg"
+   ],
+   "created": 1796595463451,
+   "updated": "2026-12-06T22:17:43.451Z"
+  },
   {
    "id": "pmxcehbth",
    "name": "جاگر تک قرمز یلدایی",
