@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:46:31.348Z",
+  "updated": "2026-12-06T22:46:47.741Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -4446,25 +4446,6 @@
     "images/products/pmvtb2ugt-dvj7vf.jpg"
    ],
    "updated": "2026-10-29T08:53:19.758Z"
-  },
-  {
-   "id": "pmvrxiz2r",
-   "name": "بافت ترند راه راه",
-   "category": "بافت",
-   "pinned": false,
-   "price": 1150000,
-   "stock": 1,
-   "material": "آکریل",
-   "colors": "۴",
-   "pack": "۴",
-   "desc": "سایزبندی : فری سایز(۳۶ تا ۴۴)",
-   "images": [
-    "images/products/pmvrxiz2r-2whwc9.jpg",
-    "images/products/pmvrxiz2r-plh2vx.jpg",
-    "images/products/pmvrxiz2r-o9trka.jpg",
-    "images/products/pmvrxiz2r-6ybs4x.jpg"
-   ],
-   "updated": "2026-10-28T09:46:09.966Z"
   },
   {
    "id": "pmvrxan8u",
