@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:30:59.721Z",
+  "updated": "2026-12-06T22:36:31.358Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -24,6 +24,31 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcf7w8u",
+   "name": "ست دورس یقه دار و شلوار",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 3498000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری سایز ۳۶ تا ۴۶",
+   "height": "دورس ۶۵ شلوار ۱۰۸",
+   "material": "دورس سه نخ پنبه تو کرکی",
+   "colors": "۳",
+   "pack": "۳",
+   "desc": "✅جنس یقه کار:مازراتی دبل\n✅مارک های کار گلدوزی \n✅پایین شلوار دو کاره قابلیت گت شدن\n🔥کار پنبه بدون دون دون شدن",
+   "images": [
+    "images/products/pmxcf7w8u-yx9qxu.jpg",
+    "images/products/pmxcf7w8u-pa1ci6.jpg",
+    "images/products/pmxcf7w8u-gz7m72.jpg"
+   ],
+   "created": 1796596590395,
+   "updated": "2026-12-06T22:36:30.395Z"
+  },
   {
    "id": "pmxcf0fiy",
    "name": "ست سویشرت شلوار",
