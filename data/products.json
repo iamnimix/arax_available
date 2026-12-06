@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T21:57:31.284Z",
+  "updated": "2026-12-06T21:57:39.898Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -32,7 +32,7 @@
    "hidden": false,
    "price": 1998000,
    "priceUnit": "piece",
-   "stock": 0,
+   "stock": 3,
    "code": "",
    "sizing": "فری سایز ۳۸ تا ۴۴",
    "height": "۶۰",
@@ -49,7 +49,7 @@
     "images/products/pmxcdtm7j-j0dzz4.jpg"
    ],
    "created": 1796594250475,
-   "updated": "2026-12-06T21:57:30.475Z"
+   "updated": "2026-12-06T21:57:37.961Z"
   },
   {
    "id": "pmxa3tdwq",
