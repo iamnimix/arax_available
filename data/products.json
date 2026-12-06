@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:44:54.607Z",
+  "updated": "2026-12-06T22:45:18.812Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -31,7 +31,7 @@
    "name": "بافت پلوشرت لوزی",
    "locked": false,
    "category": "بافت",
-   "pinned": false,
+   "pinned": true,
    "hidden": false,
    "price": 2198000,
    "priceUnit": "piece",
