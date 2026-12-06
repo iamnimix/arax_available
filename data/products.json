@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:42:48.575Z",
+  "updated": "2026-12-06T22:42:57.331Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -3983,28 +3983,6 @@
     "images/products/pmvwcli99-yese7a.jpg"
    ],
    "updated": "2026-11-04T08:27:58.656Z"
-  },
-  {
-   "id": "pmvw8zzhd",
-   "name": "بافت لوزی یقه گرد",
-   "category": "بافت",
-   "pinned": false,
-   "price": 1799000,
-   "stock": 0,
-   "material": "بافت آکریل",
-   "colors": "3",
-   "pack": "",
-   "desc": "🪄 سایز : فری(38 تا 46) \n✂️ قد کار : 58\n✂️ قد آستین : 59\n\n🌈 رنگ : مطابق ژورنال",
-   "images": [
-    "images/products/pmvw8zzhd-doam2h.jpg",
-    "images/products/pmvw8zzhd-lfj6kd.jpg",
-    "images/products/pmvw8zzhd-xqf5ef.jpg",
-    "images/products/pmvw8zzhd-hrkcfh.jpg",
-    "images/products/pmvw8zzhd-bpxwk6.jpg",
-    "images/products/pmvw8zzhd-mmq6v3.jpg",
-    "images/products/pmvw8zzhd-b982dm.jpg"
-   ],
-   "updated": "2026-11-02T18:39:45.275Z"
   },
   {
    "id": "pmvw859rh",
