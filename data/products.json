@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:49:41.760Z",
+  "updated": "2026-12-06T22:49:50.504Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -31,7 +31,7 @@
    "name": "بافت پلوشرت یلدایی",
    "locked": false,
    "category": "بافت",
-   "pinned": false,
+   "pinned": true,
    "hidden": false,
    "price": 1998000,
    "priceUnit": "piece",
