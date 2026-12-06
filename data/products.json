@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:48:09.034Z",
+  "updated": "2026-12-06T22:49:41.760Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -26,6 +26,32 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcfosql",
+   "name": "بافت پلوشرت یلدایی",
+   "locked": false,
+   "category": "بافت",
+   "pinned": false,
+   "hidden": false,
+   "price": 1998000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "بافت آکریل",
+   "colors": "۱",
+   "pack": "۵",
+   "desc": "",
+   "images": [
+    "images/products/pmxcfosql-adjktk.jpg",
+    "images/products/pmxcfosql-qn9kiw.jpg",
+    "images/products/pmxcfosql-gzzky9.jpg",
+    "images/products/pmxcfosql-1jg1se.jpg"
+   ],
+   "created": 1796597380958,
+   "updated": "2026-12-06T22:49:40.958Z"
+  },
   {
    "id": "pmxcfil3i",
    "name": "بافت پلوشرت لوزی",
