@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:26:19.662Z",
+  "updated": "2026-12-06T22:28:56.352Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -24,6 +24,34 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcey0nc",
+   "name": "ست دورس نیم زیپ شلوار",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 3498000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری ۳۶ تا ۴۶",
+   "height": "دورس ۷۰ شلوار ۱۰۸",
+   "material": "دورس سه نخ پنبه داخل کرک",
+   "colors": "۶",
+   "pack": "۶",
+   "desc": "✅زیپ نیو وارداتی\n✅مارک های کار گلدوزی \n✅پایین شلوار دو کاره قابلیت گت شدن\n🔥کار پنبه بدون دون دون شدن",
+   "images": [
+    "images/products/pmxcey0nc-rygi03.jpg",
+    "images/products/pmxcey0nc-xt0pwn.jpg",
+    "images/products/pmxcey0nc-8lam6u.jpg",
+    "images/products/pmxcey0nc-2e455g.jpg",
+    "images/products/pmxcey0nc-aj04yx.jpg",
+    "images/products/pmxcey0nc-ub5wtb.jpg"
+   ],
+   "created": 1796596135374,
+   "updated": "2026-12-06T22:28:55.374Z"
+  },
   {
    "id": "pmxceufog",
    "name": "دورس بابانوئل",
