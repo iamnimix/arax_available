@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:00:09.501Z",
+  "updated": "2026-12-06T22:03:05.800Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,38 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxce0m9k",
+   "name": "ست دورس شلوار بگ",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 2198000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری سایز ۳۶ تا ۴۶",
+   "height": "",
+   "material": "دورس سه نخ اسپان با کیفیت",
+   "colors": "۶",
+   "pack": "۶",
+   "desc": "",
+   "images": [
+    "images/products/pmxce0m9k-5stvue.jpg",
+    "images/products/pmxce0m9k-ibz5is.jpg",
+    "images/products/pmxce0m9k-acsbbx.jpg",
+    "images/products/pmxce0m9k-o0v59w.jpg",
+    "images/products/pmxce0m9k-iyophp.jpg",
+    "images/products/pmxce0m9k-hbbv3c.jpg",
+    "images/products/pmxce0m9k-59lv8v.jpg",
+    "images/products/pmxce0m9k-f7x33c.jpg",
+    "images/products/pmxce0m9k-q74ade.jpg",
+    "images/products/pmxce0m9k-cgyhne.jpg"
+   ],
+   "created": 1796594584911,
+   "updated": "2026-12-06T22:03:04.911Z"
+  },
   {
    "id": "pmxcdwqxp",
    "name": "دورس یقه دار everything",
