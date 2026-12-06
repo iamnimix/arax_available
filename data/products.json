@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:45:18.812Z",
+  "updated": "2026-12-06T22:46:24.343Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -1027,16 +1027,19 @@
     "images/products/alsat-49909-0-ec862e15.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-12-06T22:42:08.120Z",
+   "updated": "2026-12-06T22:46:22.965Z",
    "name": "بافت یقه گرد یلدایی",
-   "price": 0,
+   "price": 1698000,
    "pack": "۵",
    "colors": "۱",
    "sizing": "فری سایز",
    "height": "",
    "material": "بافت اکریل",
    "code": "rx560000239298",
-   "desc": "بافت یقه گرد یلدایی — برند آراکس| ARAX"
+   "desc": "بافت یقه گرد یلدایی — برند آراکس| ARAX",
+   "locked": false,
+   "pinned": false,
+   "hidden": false
   },
   {
    "id": "a49907",
