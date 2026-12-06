@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:40:06.943Z",
+  "updated": "2026-12-06T22:41:01.462Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -598,7 +598,7 @@
    "code": "",
    "sizing": "فری",
    "height": "",
-   "material": "دورس سه نخ داخل کرکی",
+   "material": "دورس سه نخ پنبه داخل کرکی",
    "colors": "۴",
    "pack": "۴",
    "desc": "",
@@ -613,7 +613,7 @@
     "images/products/pmxa3tdwq-971wy1.jpg"
    ],
    "created": 1796456513610,
-   "updated": "2026-12-05T07:41:53.610Z"
+   "updated": "2026-12-06T22:41:00.094Z"
   },
   {
    "id": "pmxa298j0",
