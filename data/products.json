@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T20:29:49.353Z",
+  "updated": "2026-12-06T21:57:31.284Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,34 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcdtm7j",
+   "name": "دورس تامی",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1998000,
+   "priceUnit": "piece",
+   "stock": 0,
+   "code": "",
+   "sizing": "فری سایز ۳۸ تا ۴۴",
+   "height": "۶۰",
+   "material": "دورس سه نخ پنبه داخل کرکی گلدوزی شده تراکم بالا",
+   "colors": "۵",
+   "pack": "۵",
+   "desc": "بدون دون دون شدن و پرز دهی",
+   "images": [
+    "images/products/pmxcdtm7j-92crzd.jpg",
+    "images/products/pmxcdtm7j-wxvfql.jpg",
+    "images/products/pmxcdtm7j-srdvla.jpg",
+    "images/products/pmxcdtm7j-e94h9s.jpg",
+    "images/products/pmxcdtm7j-srktiv.jpg",
+    "images/products/pmxcdtm7j-j0dzz4.jpg"
+   ],
+   "created": 1796594250475,
+   "updated": "2026-12-06T21:57:30.475Z"
+  },
   {
    "id": "pmxa3tdwq",
    "name": "ست دورس پلو و جاگر",
