@@ -1,11 +1,12 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:42:15.233Z",
+  "updated": "2026-12-06T22:42:38.847Z",
   "alsatIgnore": [
    "49694",
    "49962",
-   "49954"
+   "49954",
+   "49662"
   ]
  },
  "categories": [
@@ -1286,30 +1287,6 @@
    "material": "دورس حوله ای ویتکس با کیفیت",
    "code": "rx560000239287",
    "desc": "دورس یقه گرد CHICAGO — برند آراکس| ARAX"
-  },
-  {
-   "id": "a49662",
-   "alsatId": "49662",
-   "category": "",
-   "priceUnit": "piece",
-   "stock": 0,
-   "images": [
-    "images/products/alsat-49662-0-1122080a.jpg",
-    "images/products/alsat-49662-1-8bf5f8d4.jpg",
-    "images/products/alsat-49662-2-b0e59c72.jpg",
-    "images/products/alsat-49662-3-69882536.jpg"
-   ],
-   "created": 1795858380818,
-   "updated": "2026-11-28T09:03:00Z",
-   "name": "بافت لوزی اکریل",
-   "price": 2100000,
-   "pack": "۶",
-   "colors": "۳",
-   "sizing": "فری سایز",
-   "height": "",
-   "material": "اکریل ترک",
-   "code": "rx560000239286",
-   "desc": "بافت لوزی اکریل — برند آراکس| ARAX"
   },
   {
    "id": "pmwwj168s",
