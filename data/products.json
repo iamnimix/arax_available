@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:43:20.161Z",
+  "updated": "2026-12-06T22:44:54.607Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -26,6 +26,33 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcfil3i",
+   "name": "بافت پلوشرت لوزی",
+   "locked": false,
+   "category": "بافت",
+   "pinned": false,
+   "hidden": false,
+   "price": 2198000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری ۳۸ تا ۴۴",
+   "height": "",
+   "material": "آکریل ترک",
+   "colors": "۳",
+   "pack": "۶",
+   "desc": "",
+   "images": [
+    "images/products/pmxcfil3i-9umdho.jpg",
+    "images/products/pmxcfil3i-4mv7sf.jpg",
+    "images/products/pmxcfil3i-xtq83v.jpg",
+    "images/products/pmxcfil3i-fpugwh.jpg",
+    "images/products/pmxcfil3i-wpjr30.jpg"
+   ],
+   "created": 1796597093691,
+   "updated": "2026-12-06T22:44:53.691Z"
+  },
   {
    "id": "pmxcfcbhw",
    "name": "ست دورس استین رگلان Adidas",
