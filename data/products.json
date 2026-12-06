@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:41:01.462Z",
+  "updated": "2026-12-06T22:42:10.482Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -1022,9 +1022,9 @@
     "images/products/alsat-49909-0-ec862e15.jpg"
    ],
    "created": 1795960359410,
-   "updated": "2026-11-29T06:00:00Z",
+   "updated": "2026-12-06T22:42:08.120Z",
    "name": "بافت یقه گرد یلدایی",
-   "price": 1790000,
+   "price": 0,
    "pack": "۵",
    "colors": "۱",
    "sizing": "فری سایز",
