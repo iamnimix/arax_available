@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:03:05.800Z",
+  "updated": "2026-12-06T22:04:50.242Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,36 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxce2x43",
+   "name": "شنل کمر دار وگاس فوتر",
+   "locked": false,
+   "category": "پالتو",
+   "pinned": false,
+   "hidden": false,
+   "price": 2698000,
+   "priceUnit": "piece",
+   "stock": 18,
+   "code": "",
+   "sizing": "فری سایز ۳۸ تا ۴۴",
+   "height": "۷۵",
+   "material": "فوتر درجه یک",
+   "colors": "۵",
+   "pack": "۵",
+   "desc": "",
+   "images": [
+    "images/products/pmxce2x43-odlr62.jpg",
+    "images/products/pmxce2x43-904fha.jpg",
+    "images/products/pmxce2x43-bp7lgv.jpg",
+    "images/products/pmxce2x43-kmoux7.jpg",
+    "images/products/pmxce2x43-1w58v6.jpg",
+    "images/products/pmxce2x43-0koxor.jpg",
+    "images/products/pmxce2x43-qhiwqr.jpg",
+    "images/products/pmxce2x43-fng2iy.jpg"
+   ],
+   "created": 1796594689532,
+   "updated": "2026-12-06T22:04:49.532Z"
+  },
   {
    "id": "pmxce0m9k",
    "name": "ست دورس شلوار بگ",
