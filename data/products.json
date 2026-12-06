@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:38:21.980Z",
+  "updated": "2026-12-06T22:40:06.943Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -24,6 +24,36 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcfcbhw",
+   "name": "ست دورس استین رگلان Adidas",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 2398000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری سایژ ۳۶ تا ۴۶",
+   "height": "",
+   "material": "دورس داخل کرک",
+   "colors": "۴",
+   "pack": "۴",
+   "desc": "",
+   "images": [
+    "images/products/pmxcfcbhw-vw50y0.jpg",
+    "images/products/pmxcfcbhw-w8qi3y.jpg",
+    "images/products/pmxcfcbhw-e626xg.jpg",
+    "images/products/pmxcfcbhw-4sa44t.jpg",
+    "images/products/pmxcfcbhw-j8yrgh.jpg",
+    "images/products/pmxcfcbhw-vi4fkv.jpg",
+    "images/products/pmxcfcbhw-y4l8vb.jpg",
+    "images/products/pmxcfcbhw-2nx97b.jpg"
+   ],
+   "created": 1796596806128,
+   "updated": "2026-12-06T22:40:06.128Z"
+  },
   {
    "id": "pmxcfa83y",
    "name": "ست هودی و شلوار",
