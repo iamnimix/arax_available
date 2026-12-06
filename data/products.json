@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:24:21.536Z",
+  "updated": "2026-12-06T22:26:11.198Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -24,6 +24,35 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxceufog",
+   "name": "دورس بابانوئل",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1250000,
+   "priceUnit": "piece",
+   "stock": 10,
+   "code": "",
+   "sizing": "فری ۳۸ تا ۴۶",
+   "height": "۶۵",
+   "material": "دورس دونخ پنبه",
+   "colors": "۱",
+   "pack": "۴",
+   "desc": "قد استین۶۰",
+   "images": [
+    "images/products/pmxceufog-93eyao.jpg",
+    "images/products/pmxceufog-6eni0i.jpg",
+    "images/products/pmxceufog-gna5pw.jpg",
+    "images/products/pmxceufog-lbxddk.jpg",
+    "images/products/pmxceufog-jehjxo.jpg",
+    "images/products/pmxceufog-kmku8c.jpg",
+    "images/products/pmxceufog-bqlq8h.jpg"
+   ],
+   "created": 1796595970124,
+   "updated": "2026-12-06T22:26:10.124Z"
+  },
   {
    "id": "pmxcerguu",
    "name": "شلوار بگ جاگرشو نگین کاری شده",
