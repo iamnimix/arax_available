@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:09:17.484Z",
+  "updated": "2026-12-06T22:10:29.838Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,30 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxceah0i",
+   "name": "دورس پنبه LA",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1580000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری سایز ۳۶ تا ۴۴",
+   "height": "۶۷",
+   "material": "دورس دونخ پنبه داخل کرک",
+   "colors": "۵",
+   "pack": "۵",
+   "desc": "عرض ۶۰",
+   "images": [
+    "images/products/pmxceah0i-y3jyt5.jpg",
+    "images/products/pmxceah0i-wvgpjd.jpg"
+   ],
+   "created": 1796595028921,
+   "updated": "2026-12-06T22:10:28.921Z"
+  },
   {
    "id": "pmxce8rq8",
    "name": "جاگر فول بگ بالونی",
