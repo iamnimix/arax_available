@@ -1,13 +1,14 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:51:32.973Z",
+  "updated": "2026-12-06T22:53:04.703Z",
   "alsatIgnore": [
    "49694",
    "49962",
    "49954",
    "49662",
-   "49949"
+   "49949",
+   "49952"
   ]
  },
  "categories": [
@@ -949,29 +950,6 @@
    "locked": false,
    "pinned": false,
    "hidden": false
-  },
-  {
-   "id": "a49952",
-   "alsatId": "49952",
-   "category": "",
-   "priceUnit": "piece",
-   "stock": 10,
-   "images": [
-    "images/products/alsat-49952-0-22023bc2.jpg",
-    "images/products/alsat-49952-1-7edef20d.jpg",
-    "images/products/alsat-49952-2-107895d7.jpg"
-   ],
-   "created": 1795960359410,
-   "updated": "2026-11-29T09:47:00Z",
-   "name": "بافت پلو پرچمی",
-   "price": 1958000,
-   "pack": "۶",
-   "colors": "۱",
-   "sizing": "فری سایز",
-   "height": "",
-   "material": "بافت آکریلیک",
-   "code": "rx560000239303",
-   "desc": "بافت پلو پرچمی — برند آراکس| ARAX"
   },
   {
    "id": "a49946",
