@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:20:21.247Z",
+  "updated": "2026-12-06T22:21:55.844Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,34 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxceowu6",
+   "name": "ست سه تیکه یاموشان",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 2498000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری ۳۸ تا ۴۶",
+   "height": "",
+   "material": "دورس توکرکی",
+   "colors": "۶",
+   "pack": "۶",
+   "desc": "",
+   "images": [
+    "images/products/pmxceowu6-a1ds2h.jpg",
+    "images/products/pmxceowu6-ei52ch.jpg",
+    "images/products/pmxceowu6-8pfkg3.jpg",
+    "images/products/pmxceowu6-8hg0ct.jpg",
+    "images/products/pmxceowu6-j0zuk6.jpg",
+    "images/products/pmxceowu6-whwfau.jpg"
+   ],
+   "created": 1796595714853,
+   "updated": "2026-12-06T22:21:54.853Z"
+  },
   {
    "id": "pmxcen1tu",
    "name": "ست هودی شلوار سه تیکه وست شو",
