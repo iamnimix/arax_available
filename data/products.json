@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:21:55.844Z",
+  "updated": "2026-12-06T22:23:41.108Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,29 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcerguu",
+   "name": "شلوار بگ جاگرشو نگین کاری شده",
+   "locked": false,
+   "category": "محصولات شلوار",
+   "pinned": false,
+   "hidden": false,
+   "price": 2198000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری ۳۶ تا ۴۶",
+   "height": "۱۱۰",
+   "material": "دورس‌دونخ پنبه گلوبال",
+   "colors": "۱",
+   "pack": "۴",
+   "desc": "دور ران ۶۸",
+   "images": [
+    "images/products/pmxcerguu-rwosfx.jpg"
+   ],
+   "created": 1796595820198,
+   "updated": "2026-12-06T22:23:40.198Z"
+  },
   {
    "id": "pmxceowu6",
    "name": "ست سه تیکه یاموشان",
