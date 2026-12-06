@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:42:38.847Z",
+  "updated": "2026-12-06T22:42:48.575Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -3335,26 +3335,6 @@
    ],
    "created": 1793966107057,
    "updated": "2026-11-06T11:55:07.057Z"
-  },
-  {
-   "id": "pmw3b296e",
-   "name": "بافت سگ سوسیسی",
-   "category": "بافت",
-   "pinned": false,
-   "price": 2198000,
-   "stock": 0,
-   "material": "آکریل ترک نرمولطیف🍁❄️",
-   "colors": "6",
-   "pack": "6",
-   "desc": "سایزبندی : 36 تا 44",
-   "images": [
-    "images/products/pmw3b296e-01b8av.jpg",
-    "images/products/pmw3b296e-6opnjq.jpg",
-    "images/products/pmw3b296e-dtutm7.jpg",
-    "images/products/pmw3b296e-gu847r.jpg",
-    "images/products/pmw3b296e-nhqxmr.jpg"
-   ],
-   "updated": "2026-11-11T16:27:59.857Z"
   },
   {
    "id": "pmw3awah8",
