@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:28:56.352Z",
+  "updated": "2026-12-06T22:30:59.721Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -24,6 +24,33 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcf0fiy",
+   "name": "ست سویشرت شلوار",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 3498000,
+   "priceUnit": "piece",
+   "stock": 88,
+   "code": "",
+   "sizing": "فری ۳۶ تا ۴۶",
+   "height": "سویی ۶۵ شلوار ۱۰۸",
+   "material": "دورس سه نخ پنبه تو کرکی",
+   "colors": "۵",
+   "pack": "۵",
+   "desc": "✅زیپ نیو وارداتی\n✅مارک های کار گلدوزی \n✅پایین شلوار دو کاره قابلیت گت شدن\n🔥کار پنبه بدون دون دون شدن",
+   "images": [
+    "images/products/pmxcf0fiy-nb2m0p.jpg",
+    "images/products/pmxcf0fiy-extzhq.jpg",
+    "images/products/pmxcf0fiy-53a2yk.jpg",
+    "images/products/pmxcf0fiy-m912ze.jpg",
+    "images/products/pmxcf0fiy-62dyno.jpg"
+   ],
+   "created": 1796596258940,
+   "updated": "2026-12-06T22:30:58.940Z"
+  },
   {
    "id": "pmxcey0nc",
    "name": "ست دورس نیم زیپ شلوار",
