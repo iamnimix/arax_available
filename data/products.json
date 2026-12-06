@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:04:50.242Z",
+  "updated": "2026-12-06T22:09:17.484Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,33 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxce8rq8",
+   "name": "جاگر فول بگ بالونی",
+   "locked": false,
+   "category": "محصولات شلوار",
+   "pinned": false,
+   "hidden": false,
+   "price": 2198000,
+   "priceUnit": "piece",
+   "stock": 15,
+   "code": "",
+   "sizing": "فری سایز ۳۶ تا ۴۶",
+   "height": "",
+   "material": "پنبه سه نخ گرم بالا سنگین",
+   "colors": "۳",
+   "pack": "۳",
+   "desc": "",
+   "images": [
+    "images/products/pmxce8rq8-fyscow.jpg",
+    "images/products/pmxce8rq8-ed97n3.jpg",
+    "images/products/pmxce8rq8-ai5q2d.jpg",
+    "images/products/pmxce8rq8-nouwi1.jpg",
+    "images/products/pmxce8rq8-vg1xqh.jpg"
+   ],
+   "created": 1796594956612,
+   "updated": "2026-12-06T22:09:16.612Z"
+  },
   {
    "id": "pmxce2x43",
    "name": "شنل کمر دار وگاس فوتر",
