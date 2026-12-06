@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:14:19.335Z",
+  "updated": "2026-12-06T22:15:51.897Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,31 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcehbth",
+   "name": "جاگر تک قرمز یلدایی",
+   "locked": false,
+   "category": "محصولات شلوار",
+   "pinned": false,
+   "hidden": false,
+   "price": 1198000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری سایز ۳۶ تا ۴۶",
+   "height": "",
+   "material": "دورس داخل کرک باکیفیت",
+   "colors": "۱",
+   "pack": "۵",
+   "desc": "",
+   "images": [
+    "images/products/pmxcehbth-wtzlg7.jpg",
+    "images/products/pmxcehbth-zrs9a9.jpg",
+    "images/products/pmxcehbth-jx30br.jpg"
+   ],
+   "created": 1796595351073,
+   "updated": "2026-12-06T22:15:51.073Z"
+  },
   {
    "id": "pmxcefdmc",
    "name": "هودی master",
