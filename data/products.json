@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T21:57:39.898Z",
+  "updated": "2026-12-06T22:00:09.501Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,35 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcdwqxp",
+   "name": "دورس یقه دار everything",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1998000,
+   "priceUnit": "piece",
+   "stock": 15,
+   "code": "",
+   "sizing": "فری سایز ۳۸ تا ۴۴",
+   "height": "۶۰",
+   "material": "دورس سه نخ پنبه داخل کرکی گلدوزی تراکم بالا",
+   "colors": "۵",
+   "pack": "۶",
+   "desc": "بدون دون دون شدن و پرزدهی",
+   "images": [
+    "images/products/pmxcdwqxp-rw0c5g.jpg",
+    "images/products/pmxcdwqxp-w1wazy.jpg",
+    "images/products/pmxcdwqxp-jp96ze.jpg",
+    "images/products/pmxcdwqxp-1r6tfe.jpg",
+    "images/products/pmxcdwqxp-ahz0ts.jpg",
+    "images/products/pmxcdwqxp-vkonrm.jpg",
+    "images/products/pmxcdwqxp-fav1ft.jpg"
+   ],
+   "created": 1796594408745,
+   "updated": "2026-12-06T22:00:08.745Z"
+  },
   {
    "id": "pmxcdtm7j",
    "name": "دورس تامی",
