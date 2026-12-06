@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:11:30.944Z",
+  "updated": "2026-12-06T22:12:28.013Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,30 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxced02q",
+   "name": "دورس پنبه 07",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1580000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری سایز ۳۶ تا ۴۴",
+   "height": "۶۷",
+   "material": "دورس دونخ پنبه داخل کرک",
+   "colors": "۵",
+   "pack": "۵",
+   "desc": "عرض ۶۰",
+   "images": [
+    "images/products/pmxced02q-0xxsig.jpg",
+    "images/products/pmxced02q-coi39b.jpg"
+   ],
+   "created": 1796595146936,
+   "updated": "2026-12-06T22:12:26.936Z"
+  },
   {
    "id": "pmxcebsdt",
    "name": "دورس پنبه texas",
