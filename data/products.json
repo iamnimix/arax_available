@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:36:31.358Z",
+  "updated": "2026-12-06T22:38:21.980Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -24,6 +24,32 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcfa83y",
+   "name": "ست هودی و شلوار",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 3498000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری ۳۶ تا ۴۶",
+   "height": "دورس۶۵ شلوار ۱۰۸",
+   "material": "دورس سه نخ پنبه تو کرکی",
+   "colors": "۴",
+   "pack": "۴",
+   "desc": "✅مارک های کار گلدوزی \n✅پایین شلوار دو کاره قابلیت گت شدن\n🔥کار پنبه بدون دون دون شدن",
+   "images": [
+    "images/products/pmxcfa83y-72wl91.jpg",
+    "images/products/pmxcfa83y-u5mtp9.jpg",
+    "images/products/pmxcfa83y-w9ydbb.jpg",
+    "images/products/pmxcfa83y-1ye1vm.jpg"
+   ],
+   "created": 1796596701032,
+   "updated": "2026-12-06T22:38:21.032Z"
+  },
   {
    "id": "pmxcf7w8u",
    "name": "ست دورس یقه دار و شلوار",
