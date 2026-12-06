@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:12:28.013Z",
+  "updated": "2026-12-06T22:13:19.468Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,30 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcee46l",
+   "name": "دورس پنبه travel",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1580000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری سایز ۳۶ تا ۴۴",
+   "height": "۶۷",
+   "material": "دورس دونخ پنبه داخل کرک",
+   "colors": "۵",
+   "pack": "۵",
+   "desc": "عرض ۶۰",
+   "images": [
+    "images/products/pmxcee46l-t4f0d7.jpg",
+    "images/products/pmxcee46l-cgf61p.jpg"
+   ],
+   "created": 1796595198683,
+   "updated": "2026-12-06T22:13:18.683Z"
+  },
   {
    "id": "pmxced02q",
    "name": "دورس پنبه 07",
