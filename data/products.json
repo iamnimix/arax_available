@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:17:44.426Z",
+  "updated": "2026-12-06T22:20:21.247Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,32 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcen1tu",
+   "name": "ست هودی شلوار سه تیکه وست شو",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 2998000,
+   "priceUnit": "piece",
+   "stock": 55,
+   "code": "",
+   "sizing": "فری سایز ۳۸ تا ۴۸",
+   "height": "",
+   "material": "دورس تو کرکی",
+   "colors": "۴",
+   "pack": "۴",
+   "desc": "",
+   "images": [
+    "images/products/pmxcen1tu-dbppm9.jpg",
+    "images/products/pmxcen1tu-xc6jli.jpg",
+    "images/products/pmxcen1tu-ldq0oa.jpg",
+    "images/products/pmxcen1tu-mhcr7g.jpg"
+   ],
+   "created": 1796595620290,
+   "updated": "2026-12-06T22:20:20.290Z"
+  },
   {
    "id": "pmxcejm2s",
    "name": "ست کروم هاتز",
