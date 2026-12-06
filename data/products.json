@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T22:13:19.468Z",
+  "updated": "2026-12-06T22:14:19.335Z",
   "alsatIgnore": [
    "49694",
    "49962"
@@ -23,6 +23,30 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxcefdmc",
+   "name": "هودی master",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1680000,
+   "priceUnit": "piece",
+   "stock": 15,
+   "code": "",
+   "sizing": "فری سایز ۳۶ تا ۴۴",
+   "height": "۶۷",
+   "material": "دورس دونخ پنبه داخل کرک",
+   "colors": "۵",
+   "pack": "۵",
+   "desc": "",
+   "images": [
+    "images/products/pmxcefdmc-9sr83f.jpg",
+    "images/products/pmxcefdmc-hrbwn6.jpg"
+   ],
+   "created": 1796595258518,
+   "updated": "2026-12-06T22:14:18.518Z"
+  },
   {
    "id": "pmxcee46l",
    "name": "دورس پنبه travel",
