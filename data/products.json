@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-07T09:41:45.864Z",
+  "updated": "2026-12-07T09:44:28.350Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -1697,7 +1697,7 @@
    "hidden": false,
    "price": 1598000,
    "priceUnit": "piece",
-   "stock": 5,
+   "stock": 0,
    "code": "",
    "sizing": "فری سایز(مناسب برای 38 تا 46)",
    "height": "60",
@@ -1711,7 +1711,7 @@
     "images/products/pmwucu8d2-p6mfei.jpg"
    ],
    "created": 1795504201227,
-   "updated": "2026-11-24T07:10:01.227Z"
+   "updated": "2026-12-07T09:44:25.282Z"
   },
   {
    "id": "pmwucsmgp",
