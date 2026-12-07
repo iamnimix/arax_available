@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-07T09:40:20.372Z",
+  "updated": "2026-12-07T09:41:45.864Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -27,6 +27,34 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxd2z8b6",
+   "name": "بافت کاردیگن 39",
+   "locked": false,
+   "category": "بافت",
+   "pinned": false,
+   "hidden": false,
+   "price": 1898000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "بافت اکرلیک",
+   "colors": "۲",
+   "pack": "۶",
+   "desc": "",
+   "images": [
+    "images/products/pmxd2z8b6-zded4p.jpg",
+    "images/products/pmxd2z8b6-nmj509.jpg",
+    "images/products/pmxd2z8b6-wa3ull.jpg",
+    "images/products/pmxd2z8b6-x9a5v2.jpg",
+    "images/products/pmxd2z8b6-k95eu4.jpg",
+    "images/products/pmxd2z8b6-fj89xv.jpg"
+   ],
+   "created": 1796636504647,
+   "updated": "2026-12-07T09:41:44.647Z"
+  },
   {
    "id": "pmxd2xdvm",
    "name": "دورس یقه گرد تامی",
