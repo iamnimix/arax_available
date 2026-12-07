@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-07T09:44:28.350Z",
+  "updated": "2026-12-07T09:44:43.512Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -1615,7 +1615,7 @@
    "hidden": false,
    "price": 1380000,
    "priceUnit": "piece",
-   "stock": 10,
+   "stock": 0,
    "code": "",
    "sizing": "فری سایز 36 تا 44",
    "height": "",
@@ -1631,7 +1631,7 @@
     "images/products/pmwudmtjd-tjgu7l.jpg"
    ],
    "created": 1795505538533,
-   "updated": "2026-11-24T07:32:18.533Z"
+   "updated": "2026-12-07T09:44:41.386Z"
   },
   {
    "id": "pmwudk5ok",
