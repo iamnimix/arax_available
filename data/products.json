@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-06T23:00:48.597Z",
+  "updated": "2026-12-07T09:38:46.826Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -27,6 +27,35 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxd2vc5n",
+   "name": "دورس یقه دار گلدوزی",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1998000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "دورس سه نخ داخل کرک",
+   "colors": "۵",
+   "pack": "۶",
+   "desc": "",
+   "images": [
+    "images/products/pmxd2vc5n-skm8xl.jpg",
+    "images/products/pmxd2vc5n-ihj27u.jpg",
+    "images/products/pmxd2vc5n-kwsxgd.jpg",
+    "images/products/pmxd2vc5n-13d8u5.jpg",
+    "images/products/pmxd2vc5n-yvk25w.jpg",
+    "images/products/pmxd2vc5n-hn66v3.jpg",
+    "images/products/pmxd2vc5n-6095vw.jpg"
+   ],
+   "created": 1796636325623,
+   "updated": "2026-12-07T09:38:45.623Z"
+  },
   {
    "id": "pmxcfosql",
    "name": "بافت پلوشرت یلدایی",
