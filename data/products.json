@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-07T09:38:46.826Z",
+  "updated": "2026-12-07T09:40:20.372Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -27,6 +27,34 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxd2xdvm",
+   "name": "دورس یقه گرد تامی",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1998000,
+   "priceUnit": "piece",
+   "stock": 5,
+   "code": "",
+   "sizing": "فری",
+   "height": "",
+   "material": "دورس سه نخ پنبه‌داخل کرکی",
+   "colors": "۵",
+   "pack": "۵",
+   "desc": "",
+   "images": [
+    "images/products/pmxd2xdvm-lb97j3.jpg",
+    "images/products/pmxd2xdvm-uclolc.jpg",
+    "images/products/pmxd2xdvm-bvtpyc.jpg",
+    "images/products/pmxd2xdvm-1y8w0t.jpg",
+    "images/products/pmxd2xdvm-ntgq4y.jpg",
+    "images/products/pmxd2xdvm-awwgwy.jpg"
+   ],
+   "created": 1796636419269,
+   "updated": "2026-12-07T09:40:19.269Z"
+  },
   {
    "id": "pmxd2vc5n",
    "name": "دورس یقه دار گلدوزی",
