@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-07T09:44:52.194Z",
+  "updated": "2026-12-07T09:44:57.383Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -2308,7 +2308,7 @@
    "hidden": false,
    "price": 1450000,
    "priceUnit": "piece",
-   "stock": 20,
+   "stock": 0,
    "code": "",
    "sizing": "فری سایز",
    "height": "",
@@ -2321,7 +2321,7 @@
     "images/products/pmwmm2sga-ms23op.jpg"
    ],
    "created": 1795035986938,
-   "updated": "2026-11-18T21:06:26.939Z"
+   "updated": "2026-12-07T09:44:55.145Z"
   },
   {
    "id": "pmwmm0rdx",
