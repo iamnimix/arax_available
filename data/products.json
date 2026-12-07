@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-07T09:45:20.059Z",
+  "updated": "2026-12-07T09:45:44.517Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -1395,7 +1395,7 @@
    "hidden": false,
    "price": 1480000,
    "priceUnit": "piece",
-   "stock": 10,
+   "stock": 0,
    "code": "",
    "sizing": "فری سایز ۳۶ تا ۴۴",
    "height": "۵۵",
@@ -1408,7 +1408,7 @@
     "images/products/pmwwj168s-958adv.jpg"
    ],
    "created": 1795635534639,
-   "updated": "2026-11-25T19:38:54.639Z"
+   "updated": "2026-12-07T09:45:42.033Z"
   },
   {
    "id": "pmwwiz633",
