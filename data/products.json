@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T08:23:40.154Z",
+  "updated": "2026-12-08T08:24:42.571Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -27,6 +27,34 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxefo03l",
+   "name": "بارونی بلندسانتانا",
+   "locked": false,
+   "category": "پالتو",
+   "pinned": false,
+   "hidden": false,
+   "price": 3900000,
+   "priceUnit": "piece",
+   "stock": 50,
+   "code": "",
+   "sizing": "فری سایز(مناسب برای 38 تا 44 )",
+   "height": "",
+   "material": "سوپر سانتانا",
+   "colors": "5",
+   "pack": "5",
+   "desc": "",
+   "images": [
+    "images/products/pmxefo03l-1lcn30.jpg",
+    "images/products/pmxefo03l-fkg9dz.jpg",
+    "images/products/pmxefo03l-47lbzu.jpg",
+    "images/products/pmxefo03l-e68bi7.jpg",
+    "images/products/pmxefo03l-6ft69j.jpg",
+    "images/products/pmxefo03l-yvk9xc.jpg"
+   ],
+   "created": 1796718281498,
+   "updated": "2026-12-08T08:24:41.498Z"
+  },
   {
    "id": "pmxefmr0h",
    "name": "بارونی بلند  استر کشی شده",
