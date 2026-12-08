@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T08:24:42.571Z",
+  "updated": "2026-12-08T08:25:34.310Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -27,6 +27,32 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxefp76p",
+   "name": "مدل مزونی:ترنچ کت بلونا",
+   "locked": false,
+   "category": "بامبر و ترنچ کت",
+   "pinned": false,
+   "hidden": false,
+   "price": 2598000,
+   "priceUnit": "piece",
+   "stock": 50,
+   "code": "",
+   "sizing": "فری سایز(مناسب برای 38 تا 44 )",
+   "height": "66",
+   "material": "کتان تی سی آستر دار درجه یک",
+   "colors": "4",
+   "pack": "4",
+   "desc": "",
+   "images": [
+    "images/products/pmxefp76p-qtz8bi.jpg",
+    "images/products/pmxefp76p-3w6rd9.jpg",
+    "images/products/pmxefp76p-j5ilwh.jpg",
+    "images/products/pmxefp76p-5y7adh.jpg"
+   ],
+   "created": 1796718333320,
+   "updated": "2026-12-08T08:25:33.320Z"
+  },
   {
    "id": "pmxefo03l",
    "name": "بارونی بلندسانتانا",
