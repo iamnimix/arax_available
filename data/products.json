@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T08:30:22.072Z",
+  "updated": "2026-12-08T08:31:35.463Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -29,6 +29,34 @@
   "دورس لانگ اسلیو"
  ],
  "products": [
+  {
+   "id": "pmxefwoze",
+   "name": "هودی کلاه‌دار جیب کانگرویی نگین‌کاری شده",
+   "locked": false,
+   "category": "دورس و هودی",
+   "pinned": false,
+   "hidden": false,
+   "price": 1498000,
+   "priceUnit": "piece",
+   "stock": 50,
+   "code": "",
+   "sizing": "فری سایز 36 تا 44",
+   "height": "55",
+   "material": "دورس دو نخ پنبه گلوبال",
+   "colors": "6",
+   "pack": "6",
+   "desc": "",
+   "images": [
+    "images/products/pmxefwoze-d1jv1l.jpg",
+    "images/products/pmxefwoze-llmx2j.jpg",
+    "images/products/pmxefwoze-xaoe4b.jpg",
+    "images/products/pmxefwoze-pfg7fj.jpg",
+    "images/products/pmxefwoze-fd0pby.jpg",
+    "images/products/pmxefwoze-dfks98.jpg"
+   ],
+   "created": 1796718694313,
+   "updated": "2026-12-08T08:31:34.313Z"
+  },
   {
    "id": "pmxefv7eb",
    "name": "پلوشرت لانگ اسلیو جذاب",
