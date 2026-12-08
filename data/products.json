@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T08:31:35.463Z",
+  "updated": "2026-12-08T08:34:48.598Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -29,6 +29,36 @@
   "دورس لانگ اسلیو"
  ],
  "products": [
+  {
+   "id": "pmxeg0vqs",
+   "name": "ست ویکتوری",
+   "locked": false,
+   "category": "محصولات ست",
+   "pinned": false,
+   "hidden": false,
+   "price": 2598000,
+   "priceUnit": "piece",
+   "stock": 50,
+   "code": "",
+   "sizing": "فری سایز(مناسب برای 38 تا 46 )",
+   "height": "",
+   "material": "دورس حوله ای اسپان",
+   "colors": "5",
+   "pack": "5",
+   "desc": "",
+   "images": [
+    "images/products/pmxeg0vqs-3h0677.jpg",
+    "images/products/pmxeg0vqs-pnlpwz.jpg",
+    "images/products/pmxeg0vqs-qg79me.jpg",
+    "images/products/pmxeg0vqs-979xhk.jpg",
+    "images/products/pmxeg0vqs-pfxn1w.jpg",
+    "images/products/pmxeg0vqs-s3f8zc.jpg",
+    "images/products/pmxeg0vqs-hgpard.jpg",
+    "images/products/pmxeg0vqs-ykj85k.jpg"
+   ],
+   "created": 1796718887348,
+   "updated": "2026-12-08T08:34:47.348Z"
+  },
   {
    "id": "pmxefwoze",
    "name": "هودی کلاه‌دار جیب کانگرویی نگین‌کاری شده",
