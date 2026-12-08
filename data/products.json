@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T22:32:14.763Z",
+  "updated": "2026-12-08T22:32:24.640Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -3713,7 +3713,7 @@
    "category": "بافت",
    "pinned": false,
    "price": 1550000,
-   "stock": 1,
+   "stock": 0,
    "material": "اکریل ترک درجه ۱",
    "colors": "۸",
    "pack": "۸",
@@ -3729,7 +3729,7 @@
     "images/products/pmw1u3ztj-5ncjn1.jpg",
     "images/products/pmw1u3ztj-x6zhrq.jpg"
    ],
-   "updated": "2026-11-04T08:08:25.132Z"
+   "updated": "2026-12-08T22:32:22.514Z"
   },
   {
    "id": "pmw1tr6ut",
