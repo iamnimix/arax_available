@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T08:28:56.467Z",
+  "updated": "2026-12-08T08:30:22.072Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -29,6 +29,35 @@
   "دورس لانگ اسلیو"
  ],
  "products": [
+  {
+   "id": "pmxefv7eb",
+   "name": "پلوشرت لانگ اسلیو جذاب",
+   "locked": false,
+   "category": "دورس لانگ اسلیو",
+   "pinned": false,
+   "hidden": false,
+   "price": 2198000,
+   "priceUnit": "piece",
+   "stock": 50,
+   "code": "",
+   "sizing": "فری سایز 36 تا 44",
+   "height": "60",
+   "material": "دورس پنبه دونخ لاکرا✔️ گلدوزی شده ✔️",
+   "colors": "3",
+   "pack": "3",
+   "desc": "",
+   "images": [
+    "images/products/pmxefv7eb-iuikgq.jpg",
+    "images/products/pmxefv7eb-ulrudp.jpg",
+    "images/products/pmxefv7eb-dd1gxq.jpg",
+    "images/products/pmxefv7eb-30dkf6.jpg",
+    "images/products/pmxefv7eb-rnmxyq.jpg",
+    "images/products/pmxefv7eb-h0bo2c.jpg",
+    "images/products/pmxefv7eb-n71e81.jpg"
+   ],
+   "created": 1796718620987,
+   "updated": "2026-12-08T08:30:20.987Z"
+  },
   {
    "id": "pmxeft2hh",
    "name": "پافرکمرگت",
