@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T08:27:27.392Z",
+  "updated": "2026-12-08T08:28:33.790Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -28,6 +28,31 @@
   "کاپشن و پافر"
  ],
  "products": [
+  {
+   "id": "pmxeft2hh",
+   "name": "پافرکمرگت",
+   "locked": false,
+   "category": "کاپشن و پافر",
+   "pinned": false,
+   "hidden": false,
+   "price": 1550000,
+   "priceUnit": "piece",
+   "stock": 50,
+   "code": "",
+   "sizing": "فری سایز36تا46",
+   "height": "80",
+   "material": "سیلیکونی درجه یک",
+   "colors": "5",
+   "pack": "5",
+   "desc": "",
+   "images": [
+    "images/products/pmxeft2hh-gi0sfz.jpg",
+    "images/products/pmxeft2hh-sodpv9.jpg",
+    "images/products/pmxeft2hh-3zkpkw.jpg"
+   ],
+   "created": 1796718512648,
+   "updated": "2026-12-08T08:28:32.648Z"
+  },
   {
    "id": "pmxefqn6f",
    "name": "مدل مزونی: اورکت کت کویین",
