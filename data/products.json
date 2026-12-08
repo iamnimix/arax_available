@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T08:34:48.598Z",
+  "updated": "2026-12-08T22:32:09.066Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -2844,7 +2844,7 @@
    "hidden": false,
    "price": 1898000,
    "priceUnit": "piece",
-   "stock": 12,
+   "stock": 0,
    "code": "",
    "sizing": "فری سایز",
    "height": "",
@@ -2861,7 +2861,7 @@
     "images/products/pmwjshtgf-t8zveu.jpg"
    ],
    "created": 1794865393411,
-   "updated": "2026-11-16T21:43:13.413Z"
+   "updated": "2026-12-08T22:32:07.027Z"
   },
   {
    "id": "pmwjsfibb",
