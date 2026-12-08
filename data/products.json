@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T08:22:00.806Z",
+  "updated": "2026-12-08T08:23:40.154Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -27,6 +27,32 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxefmr0h",
+   "name": "بارونی بلند  استر کشی شده",
+   "locked": false,
+   "category": "پالتو",
+   "pinned": false,
+   "hidden": false,
+   "price": 3950000,
+   "priceUnit": "piece",
+   "stock": 50,
+   "code": "",
+   "sizing": "فری سایز(مناسب برای 38 تا 44 )",
+   "height": "",
+   "material": "فوتر ۲ تن",
+   "colors": "5",
+   "pack": "5",
+   "desc": "",
+   "images": [
+    "images/products/pmxefmr0h-cbh7kq.jpg",
+    "images/products/pmxefmr0h-hr2krx.jpg",
+    "images/products/pmxefmr0h-hno853.jpg",
+    "images/products/pmxefmr0h-umswjn.jpg"
+   ],
+   "created": 1796718219143,
+   "updated": "2026-12-08T08:23:39.143Z"
+  },
   {
    "id": "pmxefkefv",
    "name": "بامبرچرم آستین دورس  (آسترکشی شده)",
