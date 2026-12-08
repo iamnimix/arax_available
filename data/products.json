@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T22:32:34.981Z",
+  "updated": "2026-12-08T22:32:41.193Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -3981,7 +3981,7 @@
    "category": "بافت",
    "pinned": false,
    "price": 1950000,
-   "stock": 2,
+   "stock": 0,
    "material": "نخ اکریل ترک نرم",
    "colors": "4",
    "pack": "4",
@@ -3991,7 +3991,7 @@
     "images/products/pmvywrvfd-meroq5.jpg",
     "images/products/pmvywrvfd-8nvs6y.jpg"
    ],
-   "updated": "2026-11-02T06:59:28.800Z"
+   "updated": "2026-12-08T22:32:39.231Z"
   },
   {
    "id": "pmvywpj5c",
