@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T08:20:41.700Z",
+  "updated": "2026-12-08T08:22:00.806Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -27,6 +27,36 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxefkefv",
+   "name": "بامبرچرم آستین دورس  (آسترکشی شده)",
+   "locked": false,
+   "category": "بامبر و ترنچ کت",
+   "pinned": false,
+   "hidden": false,
+   "price": 2400000,
+   "priceUnit": "piece",
+   "stock": 50,
+   "code": "",
+   "sizing": "فری سایز(مناسب برای 38 تا 44 )",
+   "height": "",
+   "material": "چرم+ دورس تو کرکی",
+   "colors": "5",
+   "pack": "5",
+   "desc": "",
+   "images": [
+    "images/products/pmxefkefv-egndam.jpg",
+    "images/products/pmxefkefv-6ch1qv.jpg",
+    "images/products/pmxefkefv-0854yc.jpg",
+    "images/products/pmxefkefv-z7l8wz.jpg",
+    "images/products/pmxefkefv-poe202.jpg",
+    "images/products/pmxefkefv-ybpftg.jpg",
+    "images/products/pmxefkefv-7eskvd.jpg",
+    "images/products/pmxefkefv-zy8ink.jpg"
+   ],
+   "created": 1796718119817,
+   "updated": "2026-12-08T08:21:59.817Z"
+  },
   {
    "id": "pmxefiqji",
    "name": "بامبر پایین کشبافت",
