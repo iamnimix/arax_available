@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T22:32:49.100Z",
+  "updated": "2026-12-08T22:32:57.211Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -3759,7 +3759,7 @@
    "category": "بافت",
    "pinned": false,
    "price": 1998000,
-   "stock": 1,
+   "stock": 0,
    "material": "اکریل ترک درجه ۱",
    "colors": "۴",
    "pack": "۴",
@@ -3770,7 +3770,7 @@
     "images/products/pmw1tkg10-aih0gs.jpg",
     "images/products/pmw1tkg10-3xmpet.jpg"
    ],
-   "updated": "2026-11-04T07:53:02.138Z"
+   "updated": "2026-12-08T22:32:54.992Z"
   },
   {
    "id": "pmw12teoc",
