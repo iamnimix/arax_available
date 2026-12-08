@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T08:25:34.310Z",
+  "updated": "2026-12-08T08:26:53.562Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -27,6 +27,36 @@
   "پالتو"
  ],
  "products": [
+  {
+   "id": "pmxefqn6f",
+   "name": "مدل مزونی: اورکت کت کویین",
+   "locked": false,
+   "category": "پالتو",
+   "pinned": false,
+   "hidden": false,
+   "price": 3398000,
+   "priceUnit": "piece",
+   "stock": 50,
+   "code": "",
+   "sizing": "فری سایز(مناسب برای 38 تا 44 )",
+   "height": "110",
+   "material": "کتان پارکا ضد آب گرم بالا+آستر تافته",
+   "colors": "5",
+   "pack": "5",
+   "desc": "",
+   "images": [
+    "images/products/pmxefqn6f-po3d0x.jpg",
+    "images/products/pmxefqn6f-n48sev.jpg",
+    "images/products/pmxefqn6f-71dils.jpg",
+    "images/products/pmxefqn6f-1kzx25.jpg",
+    "images/products/pmxefqn6f-k4jztw.jpg",
+    "images/products/pmxefqn6f-sjj91f.jpg",
+    "images/products/pmxefqn6f-ne8cnh.jpg",
+    "images/products/pmxefqn6f-aj12d5.jpg"
+   ],
+   "created": 1796718412476,
+   "updated": "2026-12-08T08:26:52.476Z"
+  },
   {
    "id": "pmxefp76p",
    "name": "مدل مزونی:ترنچ کت بلونا",
