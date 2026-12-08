@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-08T22:32:09.066Z",
+  "updated": "2026-12-08T22:32:14.763Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -3648,7 +3648,7 @@
    "hidden": false,
    "price": 2100000,
    "priceUnit": "piece",
-   "stock": 2,
+   "stock": 0,
    "material": "آکریل ترک نرمولطیف🍁❄️",
    "colors": "1",
    "pack": "4",
@@ -3663,7 +3663,7 @@
     "images/products/pmw3awah8-eybwdi.jpg"
    ],
    "created": 1794414493724,
-   "updated": "2026-11-11T16:28:13.724Z"
+   "updated": "2026-12-08T22:32:12.743Z"
   },
   {
    "id": "pmw38bdhl",
