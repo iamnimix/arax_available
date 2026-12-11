@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-11T22:13:26.898Z",
+  "updated": "2026-12-11T22:13:34.956Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -589,7 +589,7 @@
    "name": "دورس بابانوئل",
    "locked": false,
    "category": "دورس و هودی",
-   "pinned": true,
+   "pinned": false,
    "hidden": false,
    "price": 1250000,
    "priceUnit": "piece",
