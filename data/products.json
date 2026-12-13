@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-13T15:04:47.739Z",
+  "updated": "2026-12-13T15:05:12.699Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -4171,7 +4171,7 @@
    "category": "بامبر و ترنچ کت",
    "pinned": false,
    "price": 3598000,
-   "stock": 2,
+   "stock": 0,
    "material": "چرم پلار وارداتی ,تمام کار استرکشی شده ,نواردوزی شده ,دمپا و مچ کشبافت پنبه",
    "colors": "2",
    "pack": "4",
@@ -4182,7 +4182,7 @@
     "images/products/pmvxhxmg3-dtcdwa.jpg",
     "images/products/pmvxhxmg3-t7ztbg.jpg"
    ],
-   "updated": "2026-11-01T07:16:15.661Z"
+   "updated": "2026-12-13T15:05:10.450Z"
   },
   {
    "id": "pmvxhm279",
