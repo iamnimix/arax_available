@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-11T22:13:57.658Z",
+  "updated": "2026-12-13T15:04:47.739Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -1193,7 +1193,7 @@
    "hidden": false,
    "price": 2600000,
    "priceUnit": "piece",
-   "stock": 5,
+   "stock": 0,
    "code": "",
    "sizing": "فری سایز ۳۶ تا ۴۶",
    "height": "",
@@ -1209,7 +1209,7 @@
     "images/products/pmx6niavu-tuqm8a.jpg"
    ],
    "created": 1796247719316,
-   "updated": "2026-12-02T21:41:59.316Z"
+   "updated": "2026-12-13T15:04:45.661Z"
   },
   {
    "id": "a50106",
