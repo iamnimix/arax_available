@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-14T19:01:46.097Z",
+  "updated": "2026-12-14T19:02:01.541Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -4057,7 +4057,7 @@
    "id": "pmvyaedza",
    "name": "بلوز بافت سنتی",
    "category": "بافت",
-   "pinned": true,
+   "pinned": false,
    "hidden": false,
    "price": 2150000,
    "priceUnit": "piece",
