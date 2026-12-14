@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-14T19:03:58.323Z",
+  "updated": "2026-12-14T19:04:07.176Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -899,7 +899,7 @@
    "hidden": false,
    "price": 2698000,
    "priceUnit": "piece",
-   "stock": 18,
+   "stock": 0,
    "code": "",
    "sizing": "فری سایز ۳۸ تا ۴۴",
    "height": "۷۵",
@@ -918,7 +918,7 @@
     "images/products/pmxce2x43-fng2iy.jpg"
    ],
    "created": 1796594689532,
-   "updated": "2026-12-06T22:04:49.532Z"
+   "updated": "2026-12-14T19:04:05.200Z"
   },
   {
    "id": "pmxce0m9k",
