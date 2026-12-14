@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-14T19:01:38.788Z",
+  "updated": "2026-12-14T19:01:46.097Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -1413,7 +1413,7 @@
    "code": "rx560000239298",
    "desc": "بافت یقه گرد یلدایی — برند آراکس| ARAX",
    "locked": false,
-   "pinned": true,
+   "pinned": false,
    "hidden": false
   },
   {
