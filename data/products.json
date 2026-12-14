@@ -1,7 +1,7 @@
 {
  "settings": {
   "gc": "arax",
-  "updated": "2026-12-14T19:02:01.541Z",
+  "updated": "2026-12-14T19:02:28.019Z",
   "alsatIgnore": [
    "49694",
    "49962",
@@ -1840,7 +1840,7 @@
    "id": "pmwujlul2",
    "name": "کاردیگان پلنگی لش",
    "category": "بافت",
-   "pinned": false,
+   "pinned": true,
    "hidden": false,
    "price": 1800000,
    "priceUnit": "piece",
